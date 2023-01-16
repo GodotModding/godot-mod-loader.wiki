@@ -24,7 +24,7 @@ Log data to *godot.log.*. The mod ID should be provided as the 2nd arg.
 
 	func dev_log(text:String, mod_name:String = "Unknown-Mod", pretty:bool = false)
 
-Logs verbose info to *godot.log*, but only if developer logging is enabled, either via the CLI arg `--log-dev` or by temporarily changing the `DEBUG_ENABLE_DEV_LOG` to `true`.
+Logs verbose info to *godot.log*, but only if developer logging is enabled, either via the [CLI arg](https://github.com/GodotModding/godot-mod-loader/wiki/CLI-Args) `--log-dev` or by temporarily changing the `DEBUG_ENABLE_DEV_LOG` to `true`.
 
 ## Setup
 
