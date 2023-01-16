@@ -83,7 +83,16 @@ Save the scene as a PackedScene, overwriting Godot's cache if needed.
 
 	get_mod_config(mod_id:String = "", key:String = "", default_value = null)->Dictionary:
 
-Get data from a mod's config JSON file. Returns a dictionary with three keys: `data`, `error`, and `error_msg`, which are explained below.
+Get data from a mod's config JSON file. **Does not** return the data directly.
+
+Returns a dictionary with three keys: `data`, `error`, and `error_msg`. These are explained below.
+
+#### Example
+
+```gd
+# Note the use of .data here
+var do_thing = ModLoader.get_mod_config("AuthorName-ModName", "my_setting").data
+```
 
 #### Data
 
