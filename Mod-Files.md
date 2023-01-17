@@ -1,11 +1,9 @@
-## Mod Files
-
 Mods you create must have the following 2 files:
 
 - **mod_main.gd** - The init file for your mod
 - **manifest.json** - Meta data for your mod
 
-#### Example mod_main.gd
+## mod_main.gd
 
 See [API Methods](API-Methods) for more info.
 
@@ -36,7 +34,7 @@ func _ready():
 	ModLoader.mod_log("Done", LOG_NAME)
 ```
 
-#### Example manifest.json
+## manifest.json
 
 ```json
 {
