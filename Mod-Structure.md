@@ -43,10 +43,7 @@ If your mod includes custom assets such as PNGs and CSVs, these files should be 
 
 Your mod ZIP's .import folder **should only include your custom assets**. It should not include any vanilla files.
 
-<details>
-<summary><em>Notes on .import</em></summary>
-Custom assets can be easily identified by sorting by date. To clean up unused files, it's helpful to delete everything in .import that's not vanilla, then run the game again, which will re-create only the files that are actually used.
-</details>
+*Note: Custom assets can be easily identified by sorting by date. To clean up unused files, it's helpful to delete everything in .import that's not vanilla, then run the game again, which will re-create only the files that are actually used.*
 
 
 <div align="center">
