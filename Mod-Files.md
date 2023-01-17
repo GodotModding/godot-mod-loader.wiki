@@ -48,7 +48,6 @@ func _ready():
 	],
 	"extra": {
 		"godot": {
-			"id": "AuthorName-ModName",
 			"incompatibilities": [
 				"Add IDs of other mods here, if your mod conflicts with them"
 			],
