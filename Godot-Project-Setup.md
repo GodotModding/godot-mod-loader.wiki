@@ -12,3 +12,9 @@ To install ModLoader into your project:
 ![autoload-modloader](https://user-images.githubusercontent.com/43499897/212879335-2da6b724-5873-4dfb-a1ab-8737f395e89f.png)
 
 *Shown above: Adding ModLoader to the autoload settings for the game Brotato*
+
+<div align="center">
+
+**Next: [Mod Structure](Mod-Structure)**
+
+</div>
