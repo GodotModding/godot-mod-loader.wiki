@@ -25,7 +25,7 @@ yourmod.zip
         └───manifest.json
 ```
 
-#### Custom Assets
+#### Custom Assets (.import)
 
 If your mod includes custom assets such as PNGs and CSVs, these files should be included in your mod ZIP. Like in the editor, these go in a top-level directory called *.import*.
 
