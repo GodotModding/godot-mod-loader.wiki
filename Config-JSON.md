@@ -1,10 +1,10 @@
-*Note: This feature is pending, via [PR #31](https://github.com/GodotModding/godot-mod-loader/pull/31)*
-
 ModLoader supports config files in the JSON format. 
 
-Custom configs can be added by users, to a folder named *configs* (`res://configs`). 
+Custom configs can be added by users, to a folder named *configs* (`res://configs`).
 
 They are named by the mod ID (eg. `AuthorName-ModName.json`).
+
+See [get_mod_config](API-Methods#get_mod_config) in [API Methods](API-Methods) for usage in the code.
 
 ## Defaults
 
