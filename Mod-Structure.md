@@ -36,4 +36,9 @@ Your mod ZIP's .import folder **should only include your custom assets**. It sho
 Custom assets can be easily identified by sorting by date. To clean up unused files, it's helpful to delete everything in .import that's not vanilla, then run the game again, which will re-create only the files that are actually used.
 </details>
 
+
+<div align="center">
+
 **Next: [Mod Files](Mod-Files)**
+
+</div>
