@@ -10,6 +10,6 @@ This wiki covers aspects of ModLoader in depth.
 
 ## Credits
 
-🔥 ModLoader is based on the work of these brilliant people 🔥
+ModLoader is based on the work of these brilliant people:
 
 - [Delta-V-Modding](https://gitlab.com/Delta-V-Modding/Mods)
