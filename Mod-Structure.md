@@ -43,21 +43,23 @@ You can still use mod ZIPs in the editor, eg. if you want to test your zipped mo
 
 ## .import (Custom Assets)
 
-Godot projects save a version of custom assets, such as PNGs, to a top-level directory called *.import*. Assets are streamed from this folder, rather than from the asset in the file system (eg. PNGs are saved as *.import/filename.[stex](https://docs.godotengine.org/en/stable/classes/class_streamtexture.html)*).
+Godot projects save a version of custom assets, such as PNGs, to a top-level directory called *.import* (eg. PNGs are saved as *.import/filename.[stex](https://docs.godotengine.org/en/stable/classes/class_streamtexture.html)*). Assets are streamed from the files in this folder, rather than from the asset in the file system.
 
 ### Distribution
 
-Mod ZIPs need to include any custom assets from the *.import* folder. Like in the editor, these go in a top-level directory called *.import* in your ZIP.
+Mod ZIPs need to include any custom assets from the *.import* folder. 
+
+Like in the editor, these go in a top-level directory called *.import* in your ZIP.
 
 Your mod ZIP's .import folder **should only include your custom assets**. It should <u>not</u> include any vanilla assets.
 
 ### Tips
 
-For ease of use, it's highly recommended that you prefix all custom assets with your `modname_*`, eg `modname_weapon1.png`. This makes it much easier to find your custom assets in *.import*.
+It's highly recommended that you prefix all custom assets with your `modname_*`, eg `modname_weapon1.png`. This makes it much easier to find your custom assets in *.import*.
 
-To clean up unused files, it's helpful to delete everything in *.import* that's not vanilla, then run the game again. This will re-create only the files that are actually used.
+If you move assets around in the filesystem, Godot won't remove the old files from `.import`, which can make it bloated with unused, unreferenced files. To clean up these unused files, delete everything in *.import* and run the game again. This will re-create only the files that are actually used.
 
-Custom assets can also be identified by sorting by date.
+Custom assets can also be identified by sorting by the "last modified" date.
 
 ### Notes
 
