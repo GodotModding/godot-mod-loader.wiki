@@ -63,7 +63,7 @@ Custom assets can also be identified by sorting by date.
 
 ### Notes
 
-If you want to rename existing assets to include a `modname_*` prefix, you'll need to do two things: 
+If you want to rename existing assets to include a `modname_*` prefix (as per *[Tips](#tips)* above), you'll need to do two things: 
 
 1. Rename the files themselves.
     - Windows has a "PowerToy" ([download](https://learn.microsoft.com/en-us/windows/powertoys/)/[repo](https://learn.microsoft.com/en-us/windows/powertoys/)) called [Power Rename](https://learn.microsoft.com/en-us/windows/powertoys/powerrename) that will let you do this quickly, and it [supports regex](https://learn.microsoft.com/en-us/windows/powertoys/powerrename#regular-expressions).
