@@ -71,12 +71,12 @@ If you want to rename existing assets to include a `modname_*` prefix, you'll ne
 For (2), here's some example regex to replace PNG filenames in .tres files. It supports these characters in file and folder names: `A-z`, `0-9`, and `_`. See what it's doing on [regex101.com](https://regex101.com/r/lJscaf/1).
 
 Search:
-```
+```regex
 \[ext_resource path="res:\/\/mods-unpacked\/AuthorName-ModName\/([A-z0-9_!-\/]+)\/([A-z0-9_!-]+).png
 ```
 
 Replace:
-```
+```gdscript
 [ext_resource path="res://mods-unpacked/AuthorName-ModName/$1/modname_$2.png
 ```
 
