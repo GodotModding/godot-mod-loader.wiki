@@ -59,7 +59,7 @@ It's highly recommended that you prefix all custom assets with your `modname_*`,
 
 If you move assets around in the filesystem, Godot won't remove the old files from `.import`, which can make it bloated with unused, unreferenced files. To clean up these unused files, delete everything in *.import* and run the game again. This will re-create only the files that are actually used.
 
-Custom assets can also be identified by sorting by the "last modified" date.
+Custom assets can also be identified by sorting by date.
 
 ### Notes
 
