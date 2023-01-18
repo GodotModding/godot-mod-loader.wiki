@@ -37,9 +37,9 @@ yourmod.zip
 
 ### ZIPs in the Editor
 
-Godot has a bug that, in short, means you can't use both unpacked mods (in `res://mods-unpacked`) and zipped mods (in `res://mods`). If you need to use a mod as a dependency, please unzip it and add it to your project.
+Godot has a bug that, in short, means you can't use both unpacked mods (in *res://mods-unpacked*) and zipped mods (in *res://mods*). If you need to use a mod as a dependency, please unzip it and add it to your project.
 
-You can still use mod ZIPs in the editor, eg. if you want to test your zipped mod. They will load as expected, but nothing from `res://mods-unpacked` will be loaded either.
+You can still use mod ZIPs in the editor, eg. if you want to test your zipped mod. They will load as expected, but nothing from *res://mods-unpacked* will be loaded either.
 
 ## .import (Custom Assets)
 
@@ -53,7 +53,7 @@ Your mod ZIP's .import folder **should only include your custom assets**. It sho
 
 ### Tips
 
-For ease of use, it's highly recommended that you prefix all custom assets with your `modname_*`, eg `explosionsmod_weapon1.png`. This makes it much easier to find your custom assets in *.import*.
+For ease of use, it's highly recommended that you prefix all custom assets with your `modname_*`, eg `modname_weapon1.png`. This makes it much easier to find your custom assets in *.import*.
 
 Custom assets can also be identified by sorting by date.
 
@@ -68,7 +68,7 @@ If you want to rename existing assets to include a `modname_*` prefix, you'll ne
 2. Update the resource paths.
     - You can use VS Code to do this, as its search and replace also supports regex.
 
-For (2), here's some example regex to replace PNG filenames in .tres files. It supports these characters in file and folder names: `A-z`, `0-9`, and `_`.
+For (2), here's some example regex to replace PNG filenames in .tres files. It supports these characters in file and folder names: `A-z`, `0-9`, and `_`. See what it's doing on [regex101.com](https://regex101.com/r/lJscaf/1).
 
 Search:
 ```
