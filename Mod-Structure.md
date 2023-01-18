@@ -55,7 +55,7 @@ Your mod ZIP's .import folder **should only include your custom assets**. It sho
 
 ### Tips
 
-It's highly recommended that you prefix all custom assets with your `modname_*`, eg `modname_weapon1.png`. This makes it much easier to find your custom assets in *.import*.
+It's highly recommended that you prefix all custom assets with your `modname_*`, eg `modname_weapon1.png`. This makes it much easier to find your custom assets in *.import*, when building your mod ZIP or adding files to a mod's repo.
 
 If you move assets around in the filesystem, Godot won't remove the old files from `.import`, which can make it bloated with unused, unreferenced files. To clean up these unused files, delete everything in *.import* and run the game again. This will re-create only the files that are actually used.
 
