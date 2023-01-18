@@ -43,11 +43,11 @@ You can still use mod ZIPs in the editor, eg. if you want to test your zipped mo
 
 ## .import (Custom Assets)
 
+Godot projects save a version of custom assets, such as PNGs, to a top-level directory called *.import*. Assets are streamed from this folder, rather than from the asset in the file system (eg. PNGs are saved as *.import/filename.[stex](https://docs.godotengine.org/en/stable/classes/class_streamtexture.html)*).
+
 ### Distribution
 
-If your mod includes custom assets, such as PNGs and CSVs, these files should be included in your mod ZIP.
-
-Like in the editor, these go in a top-level directory called *.import*.
+Mod ZIPs need to include any custom assets from the *.import* folder. Like in the editor, these go in a top-level directory called *.import* in your ZIP.
 
 Your mod ZIP's .import folder **should only include your custom assets**. It should <u>not</u> include any vanilla assets.
 
