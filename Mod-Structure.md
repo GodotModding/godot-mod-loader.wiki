@@ -55,9 +55,9 @@ Your mod ZIP's .import folder **should only include your custom assets**. It sho
 
 For ease of use, it's highly recommended that you prefix all custom assets with your `modname_*`, eg `modname_weapon1.png`. This makes it much easier to find your custom assets in *.import*.
 
-Custom assets can also be identified by sorting by date.
+To clean up unused files, it's helpful to delete everything in *.import* that's not vanilla, then run the game again. This will re-create only the files that are actually used.
 
-To clean up unused files, it's helpful to delete everything in *.import* that's not vanilla, then run the game again, which will re-create only the files that are actually used.
+Custom assets can also be identified by sorting by date.
 
 ### Notes
 
