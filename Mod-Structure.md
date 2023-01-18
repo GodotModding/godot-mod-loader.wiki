@@ -41,7 +41,7 @@ Godot has a bug that, in short, means you can't use both unpacked mods (in *res:
 
 You can still use mod ZIPs in the editor, eg. if you want to test your zipped mod. They will load as expected, but nothing from *res://mods-unpacked* will be loaded either.
 
-## .import (Custom Assets)
+## .import
 
 Godot projects save a version of custom assets, such as PNGs, to a top-level directory called *.import* (eg. PNGs are saved as *.import/filename.[stex](https://docs.godotengine.org/en/stable/classes/class_streamtexture.html)*). Assets are streamed from the files in this folder, rather than from the asset in the file system.
 
