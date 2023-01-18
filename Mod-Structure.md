@@ -64,7 +64,7 @@ To clean up unused files, it's helpful to delete everything in *.import* that's 
 If you want to rename existing assets to include a `modname_*` prefix, you'll need to do two things: 
 
 1. Rename the files themselves.
-    - Windows has a "PowerToy" ([download](https://learn.microsoft.com/en-us/windows/powertoys/)/[repo](https://learn.microsoft.com/en-us/windows/powertoys/) called [Power Rename](https://learn.microsoft.com/en-us/windows/powertoys/powerrename) that will let you do this quickly, and it [supports regex](https://learn.microsoft.com/en-us/windows/powertoys/powerrename#regular-expressions).
+    - Windows has a "PowerToy" ([download](https://learn.microsoft.com/en-us/windows/powertoys/)/[repo](https://learn.microsoft.com/en-us/windows/powertoys/)) called [Power Rename](https://learn.microsoft.com/en-us/windows/powertoys/powerrename) that will let you do this quickly, and it [supports regex](https://learn.microsoft.com/en-us/windows/powertoys/powerrename#regular-expressions).
 2. Update the resource paths.
     - You can use VS Code to do this, as its search and replace also supports regex.
 
