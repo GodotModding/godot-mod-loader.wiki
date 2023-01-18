@@ -20,9 +20,11 @@ Note that a bug in the Godot editor prevents using zipped and unpacked mods at t
 
 ## ZIPs
 
-Mod ZIPs should have the structure shown below. The name of the ZIP is arbitrary.
+Mod ZIPs should have the structure shown below. The structure matches the structure of the filesystem when developing mods in the Godot editor.
 
-ZIPs are added to a folder named *mods* in the root.
+Mod users will add their ZIPs to a folder named *mods* in the root.
+
+The name of the ZIP is arbitrary. This gives you freedom to, for example, append it with a version string, eg. `AuthorName-ModName-v1.1.2.zip`.
 
 ```
 yourmod.zip
@@ -39,17 +41,45 @@ Godot has a bug that, in short, means you can't use both unpacked mods (in `res:
 
 You can still use mod ZIPs in the editor, eg. if you want to test your zipped mod. They will load as expected, but nothing from `res://mods-unpacked` will be loaded either.
 
-## Custom Assets (.import)
+## .import (Custom Assets)
 
-If your mod includes custom assets, such as PNGs and CSVs, these files should be included in your mod ZIP. Like in the editor, these go in a top-level directory called *.import*.
+### Distribution
+
+If your mod includes custom assets, such as PNGs and CSVs, these files should be included in your mod ZIP.
+
+Like in the editor, these go in a top-level directory called *.import*.
 
 Your mod ZIP's .import folder **should only include your custom assets**. It should <u>not</u> include any vanilla assets.
+
+### Tips
 
 For ease of use, it's highly recommended that you prefix all custom assets with your `modname_*`, eg `explosionsmod_weapon1.png`. This makes it much easier to find your custom assets in *.import*.
 
 Custom assets can also be identified by sorting by date.
 
 To clean up unused files, it's helpful to delete everything in *.import* that's not vanilla, then run the game again, which will re-create only the files that are actually used.
+
+### Notes
+
+If you want to rename existing assets to include a `modname_*` prefix, you'll need to do two things: 
+
+1. Rename the files themselves.
+    - Windows has a "PowerToy" ([download](https://learn.microsoft.com/en-us/windows/powertoys/)/[repo](https://learn.microsoft.com/en-us/windows/powertoys/) called [Power Rename](https://learn.microsoft.com/en-us/windows/powertoys/powerrename) that will let you do this quickly, and it [supports regex](https://learn.microsoft.com/en-us/windows/powertoys/powerrename#regular-expressions).
+2. Update the resource paths.
+    - You can use VS Code to do this, as its search and replace also supports regex.
+
+For (2), here's some example regex to replace PNG filenames in .tres files. It supports these characters in file and folder names: `A-z`, `0-9`, and `_`.
+
+Search:
+```
+\[ext_resource path="res:\/\/mods-unpacked\/AuthorName-ModName\/([A-z0-9_!-\/]+)\/([A-z0-9_!-]+).png
+```
+
+Replace:
+```
+[ext_resource path="res://mods-unpacked/AuthorName-ModName/$1/modname_$2.png
+```
+
 
 <br>
 
