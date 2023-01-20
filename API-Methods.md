@@ -4,27 +4,11 @@ Use these when creating your mods. See the [docs for Delta-V Modding](https://gi
 
 | Method | Description |
 | ------ | ----------- |
-| [mod_log](#mod_log) | Log data to *godot.log.* |
-| [dev_log](#dev_log) | Log verbose data to *godot.log.* Only shows if dev logging is enabled |
 | [install_script_extension](#install_script_extension) | Extend a vanilla script |
 | [add_translation_from_resource](#add_translation_from_resource) | Import a translation file (eg `mod_text.en.translation`) |
 | [append_node_in_scene](#append_node_in_scene) | Create and add a node to a instanced scene |
 | [save_scene](#save_scene) | Save the scene as a PackedScene, overwriting Godot's cache if needed |
 | [get_mod_config](#get_mod_config) | Get data from a mod's config JSON file |
-
-## Logging
-
-### mod_log
-
-	func mod_log(text:String, mod_name:String = "Unknown-Mod", pretty:bool = false)->void
-
-Log data to *godot.log.*. The mod ID should be provided as the 2nd arg.
-
-### dev_log
-
-	func dev_log(text:String, mod_name:String = "Unknown-Mod", pretty:bool = false)
-
-Logs verbose info to *godot.log*, but only if developer logging is enabled, either via the [CLI arg](https://github.com/GodotModding/godot-mod-loader/wiki/CLI-Args) `--log-dev` or by temporarily changing the `DEBUG_ENABLE_DEV_LOG` to `true`.
 
 ## Setup
 
