@@ -1,4 +1,4 @@
-Use these when creating your mods. See the [docs for Delta-V Modding](https://gitlab.com/Delta-V-Modding/Mods/-/blob/main/MODDING.md) for more details.
+Use these when creating your mods.
 
 ## Overview
 
@@ -8,24 +8,20 @@ Use these when creating your mods. See the [docs for Delta-V Modding](https://gi
 | [add_translation_from_resource](#add_translation_from_resource) | Import a translation file (eg `mod_text.en.translation`) |
 | [append_node_in_scene](#append_node_in_scene) | Create and add a node to a instanced scene |
 | [save_scene](#save_scene) | Save the scene as a PackedScene, overwriting Godot's cache if needed |
-| [get_mod_config](#get_mod_config) | Get data from a mod's config JSON file |
+| [get_mod_config](#get_mod_config) | Get data from a mod's config JSON file, or defaults from its *manifest.json* |
 
 ## install_script_extension
 
 ```gdscript
-install_script_extension(child_script_path:String)
-```
+install_script_extension(child_script_path)
 
-Args:
-
-```gdscript
 func install_script_extension(
 	# res:// path to the extending script
-	childScriptPath:String
+	child_script_path:String
 )
 ```
 
-Add a script that extends a vanilla script. This allows you to overwrite funcs, extend them, and add your own. See [Script Inheritance](https://gitlab.com/Delta-V-Modding/Mods/-/blob/main/MODDING.md#script-inheritance) in the Delta-V modding readme for more info on usage.
+Add a script that extends a vanilla script. This allows you to overwrite funcs, extend them, and add your own. See [Script Inheritance](#script-inheritance) below for more info on usage.
 
 `child_script_path` is the path to your mod's extender script path, eg `MOD/extensions/singletons/utils.gd`.
 
@@ -53,7 +49,12 @@ yourmod.zip
 ## add_translation_from_resource
 
 ```gdscript
-add_translation_from_resource(resource_path: String)
+add_translation_from_resource(resource_path)
+
+func add_translation_from_resource(
+	# res:// path to the .translation file.
+	resource_path: String
+)
 ```
 
 Add a translation file, eg "mytranslation.en.translation". The translation file should have been created in Godot already (when you add a CSV to the filesystem, such a file will be created for you).
@@ -63,27 +64,23 @@ Add a translation file, eg "mytranslation.en.translation". The translation file 
 ## append_node_in_scene
 
 ```gdscript
-append_node_in_scene(modified_scene, node_name:String = "", node_parent = null, instance_path:String = "", is_visible:bool = true)
-```
+append_node_in_scene(modified_scene, node_name, node_parent, instance_path, is_visible)
 
-Args:
-
-```gdscript
 func appendNodeInScene(
 	# an instanced scene of a PackedScene you want to replace
-	modifiedScene:Scene, 
+	modified_scene:Scene, 
 
 	# name of the new node
-	nodeName:String = "", 
+	node_name:String = "", 
 
 	# path to the parent node in the PackedScene
-	nodeParent = null, 
+	node_parent = null, 
 
 	# path used to instanciate the node
-	instancePath:String = "", 
+	instance_path:String = "", 
 
 	# node visibility state
-	isVisible:bool = true
+	is_visible:bool = true
 )
 ```
 
@@ -92,18 +89,14 @@ Create and add a node to a instanced scene.
 ## save_scene
 
 ```gdscript
-save_scene(modified_scene, scenePath:String)
-```
+save_scene(modified_scene, scene_path)
 
-Args:
-
-```gdscript
 func saveScene(
 	# an instanced scene of a PackedScene you want to replace
-	modifiedScene:Scene, 
+	modified_scene:Scene, 
 
 	# path to the PackedScene
-	scenePath:String
+	scene_path:String
 )
 ```
 
@@ -112,14 +105,23 @@ Save the scene as a PackedScene, overwriting Godot's cache if needed.
 ## get_mod_config
 
 ```gdscript
-get_mod_config(mod_id:String = "", key:String = "", default_value = null)->Dictionary:
+var all_settings = get_mod_config(mod_id)
+var key_settings = get_mod_config(mod_id, key)
+
+func get_mod_config(
+	# Full ID for the mod (eg. "AuthorName-ModName")
+	mod_id:String = "",
+
+	# (Optional) Get the data for a specific key
+	key:String = ""
+)->Dictionary:
 ```
 
 Get data from a mod's config JSON file. **Does not** return the data directly.
 
 Returns a dictionary with three keys: `data`, `error`, and `error_msg`. These are explained below.
 
-See [Config JSON](Config-JSON) for info on setting up defaults and per-user overrides.
+See [Config JSON](Config-JSON) for info on setting up defaults in your mod's *manifest.json* file, and applying per-user overrides.
 
 ### Example
 
@@ -160,6 +162,10 @@ In order to allow modifying game functions without copying the contents of the f
 
 For example, this simple script extension changes the path that save files are loaded from in the game Brotato.
 
+The location of this example script extension would be here:
+
+`res://mods-unpacked/Author-ModName/extensions/singletons/progress_data.gd`
+
 ```gdscript
 # Our base script is the original game script.
 extends "res://singletons/progress_data.gd"
@@ -174,10 +180,6 @@ func load_game_file(path:String = SAVE_PATH)->void:
 	# Note that if the vanilla script returned something, we would do this instead:
 	#return .load_game_file(modded_path)
 ```
-
-This script extension file's location would be here:
-
-`res://mods-unpacked/Author-ModName/extensions/singletons/progress_data.gd`
 
 To install it, call `modLoader.install_script_extension` from your mod's `mod_main.gd`, in `_init`:
 
