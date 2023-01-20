@@ -41,13 +41,13 @@ All methods take the form of `ModLoaderUtils.METHOD`, eg. `ModLoaderUtils.log_in
 
 | Method        | Level   | Prefix         | Description |
 | ------------- | ------- | -------------- | ----------- |
-| `log_fatal`   | Error   | `FATAL-ERROR`  | Logs the error in red and a stack trace.<br>Stops the execution in editor |
-| `log_error`   | Error   | `ERROR`        | Logs the message and pushes an error. |
-| `log_warning` | Warning | `WARNING`      | Logs the message and pushes a warning. |
-| `log_info`    | Info    | `INFO`         | Logs the message. |
-| `log_success` | Info    | `SUCCESS`      | Logs the message. |
-| `log_debug`   | Debug   | `DEBUG`        | Logs the message. |
-| `log_debug_json_print` | Debug | `DEBUG` | Logs the message formatted with [method JSON.print]. |
+| `ModLoaderUtils.log_fatal`   | Error   | `FATAL-ERROR`  | Logs the error in red and a stack trace.<br>Stops the execution in editor |
+| `ModLoaderUtils.log_error`   | Error   | `ERROR`        | Logs the message. Pushes an error |
+| `ModLoaderUtils.log_warning` | Warning | `WARNING`      | Logs the message. Pushes a warning |
+| `ModLoaderUtils.log_info`    | Info    | `INFO`         | Logs the message |
+| `ModLoaderUtils.log_success` | Info    | `SUCCESS`      | Logs the message |
+| `ModLoaderUtils.log_debug`   | Debug   | `DEBUG`        | Logs the message |
+| `ModLoaderUtils.log_debug_json_print` | Debug | `DEBUG` | Logs the message. Logs the 2nd arg `JSON.print` |
 
 ### Arguments
 
