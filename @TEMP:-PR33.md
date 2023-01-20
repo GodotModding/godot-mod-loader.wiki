@@ -58,22 +58,28 @@ Holding <kbd>ALT</kbd> during startup will invert the behavior:
 skip selection screen without the skip flag and show it with the skip flag
 
 ### Installing mods
-First, you will have to download a mod for your game. When downloading a mod always keep the basics in mind: 
-1. always confirm your sources are trustworthy 
-   - (yes, even your friends, it could be someone else using their account) 
-2. check the mod sources yourself or have someone else check for obvious bad stuff, for example:
-   - random executables
-   - a mod using the OS class (has access to your computer system)
-   - something that's not an asset 
-   - something that's not game code (not .gd)
-3. if unsure, better ask the community!
 
-Sources to download from are -
-Steam workshop, for officially supported Steam games
-Thunderstore, for unsupported and non-Steam games
-Official Discord communities (be careful)
+Mods come in the form of ZIP files. To use them, simply put your mod ZIP in a folder named "mods" in your game's main folder (ie. the place where the game EXE is -- see [Folder locations](#folder-locations) for more info).
 
-Have a mod? Good. Don't unzip it and place it inside the `mods` folder alongside the game (see [Folder locations](#folder-locations))
+You should not unzip the mod. If you do, it won't work.
+
+#### Security Basics
+
+When downloading a mod, always keep the basics in mind: 
+
+1. Always confirm your sources are trustworthy 
+   - Games usually have a modding channel on their official Discord.
+   - Be very cautious when downloading mods from Discord. Even a friend's account can be hacked. If it sounds sketchy, it probably is.
+1. Check the mod sources yourself, or have a trusted community member check it. Potentially malicious mods may include:
+   - Random executables (.exe files)
+   - A mod using the OS class (has access to your computer system)
+   - Something that's not an asset 
+   - Something that's not game code (not `.gd` or `.tres`)
+1. If unsure, better ask the community!
+1. If in doubt, don't download it.
+
+Legitimate sources include the Steam Workshop and Thunderstore, but note that even those can contain malicious mods.
+
 
 ## For Mod Developers
 
