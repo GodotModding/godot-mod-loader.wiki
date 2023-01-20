@@ -10,9 +10,7 @@ Use these when creating your mods. See the [docs for Delta-V Modding](https://gi
 | [save_scene](#save_scene) | Save the scene as a PackedScene, overwriting Godot's cache if needed |
 | [get_mod_config](#get_mod_config) | Get data from a mod's config JSON file |
 
-## Setup
-
-### install_script_extension
+## install_script_extension
 
 	func install_script_extension(child_script_path:String)
 
@@ -41,7 +39,7 @@ yourmod.zip
                 └───debug_service.gd
 ```
 
-### add_translation_from_resource
+## add_translation_from_resource
 
 	add_translation_from_resource(resource_path: String)
 
@@ -49,21 +47,19 @@ Add a translation file, eg "mytranslation.en.translation". The translation file 
 
 Note that this function is exclusive to ModLoader, and departs from Delta-V's two functions [addTranslationsFromCSV](https://gitlab.com/Delta-V-Modding/Mods/-/blob/main/MODDING.md#addtranslationsfromcsv) and [addTranslationsFromJSON](https://gitlab.com/Delta-V-Modding/Mods/-/blob/main/MODDING.md#addtranslationsfromjson), which aren't available in ModLoader.
 
-### append_node_in_scene
+## append_node_in_scene
 
 	append_node_in_scene(modified_scene, node_name:String = "", node_parent = null, instance_path:String = "", is_visible:bool = true)
 
 Create and add a node to a instanced scene.
 
-### save_scene
+## save_scene
 
 	save_scene(modified_scene, scenePath:String)
 
 Save the scene as a PackedScene, overwriting Godot's cache if needed.
 
-## General
-
-### get_mod_config
+## get_mod_config
 
 	get_mod_config(mod_id:String = "", key:String = "", default_value = null)->Dictionary:
 
@@ -71,20 +67,20 @@ Get data from a mod's config JSON file. **Does not** return the data directly.
 
 Returns a dictionary with three keys: `data`, `error`, and `error_msg`. These are explained below.
 
-#### Example
+### Example
 
 ```gd
 # Note the use of .data here
 var do_thing = ModLoader.get_mod_config("AuthorName-ModName", "my_setting").data
 ```
 
-#### Data
+### Data
 
 Data (`data`) is either the full config, or data from a specific key if one was specified.
 
 If no user config JSON exists, `data` uses the defaults set in the mod's *manifest.json* (see [Config JSON](#config-json) below). Returns an empty dictionary (`{}`) if either a) the mod's *manifest.json* has no defaults, or b) the specified `key` doesn't exist.
 
-#### Error
+### Error
 
 Error (`error`) is `0` if there were no errors, or `> 0` if the setting could not be retrieved:
 
@@ -96,6 +92,6 @@ Error (`error`) is `0` if there were no errors, or `> 0` if the setting could no
 | `3` | Invalid `key`. Custom JSON does not exist | `{}` |
 | `4` | Invalid `key`. Custom JSON *does* exist | `{}` |
 
-#### Error Msg
+### Error Msg
 
 Text representation of the error that occurred, intended to make debugging easier.
