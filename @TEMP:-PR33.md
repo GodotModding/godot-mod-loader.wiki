@@ -6,9 +6,6 @@ Once this content has been integrated into the wiki, this temporary page can be 
 
 ---
 
-
-# GDScript Mod Loader
-
 A general purpose mod-loader for GDScript-based Godot Games.
 
 ## Table of Contents
@@ -16,18 +13,17 @@ A general purpose mod-loader for GDScript-based Godot Games.
 * [For Mod Users](#for-mod-users)
   * [Mod Loader Setup](#mod-loader-setup)
   * [Installing mods](#installing-mods)
-  * [For Mod Developers](#for-mod-developers)
+* [For Mod Developers](#for-mod-developers)
     * [Development Setup](#development-setup)
     * [Developing a Mod](#developing-a-mod)
     * [Structure](#structure)
     * [Required Files](#required-files)
-  * [For Game Developers](#for-game-developers)
+* [For Game Developers](#for-game-developers)
     * [How to integrate the ModLoader into a game](#how-to-integrate-the-modloader-into-a-game)
-  * [For Mod Loader Developers](#for-mod-loader-developers)
+* [For Mod Loader Developers](#for-mod-loader-developers)
     * [Clean Setup](#clean-setup)
-  * [For Everyone](#for-everyone)
+* [For Everyone](#for-everyone)
     * [Folder locations](#folder-locations)
-  * [Credits](#credits)
 <!-- TOC -->
 
 
