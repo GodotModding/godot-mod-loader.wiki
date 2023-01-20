@@ -195,3 +195,11 @@ func _init(modLoader = ModLoader):
 To allow multiple mods to customize the same base script, `installScriptExtension` takes care to enable inheritance chaining. In practice, this is transparent to mods, and things should "just work".
 
 If a script given to `installScriptExtension` extends from a game script which is already extended, then it will be extended from the last child script. For example, if we have two mods with a `extends "res://main.gd"` script, then the first mod's script will extend from the game's `main`, but after this `"res://main.gd"` will point at the extended script, so the second mod's script will extend from the first mod's script instead.
+
+<br>
+
+<div align="center">
+
+**Next: [Logging](Logging)**
+
+</div>
