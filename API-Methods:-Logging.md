@@ -1,17 +1,15 @@
+Logging is a native Godot feature. Logs are displayed in the editor's console, and saved to the *godot.log* file.
 
-To log data to Godot's log, use `ModLoaderUtils.{method}`.
-
-Logging is a native Godot feature. Logs will be displayed in the editor's console, and saved to the *godot.log* file.
+To log data to Godot's log, use `ModLoaderUtils.{method}`. See [#methods](Methods) below for more info.
 
 ## Log Files
 
-The *godot.log* file is saved here (where `GAMENAME` is the program's name):
+Logging is done in two places by ModLoader. Replace `GAMENAME` with the program's name.
 
-`%appdata%/GAMENAME/logs/godot.log`
-
-ModLoader also saves timestamped logs to this file:
-
-`%appdata%/GAMENAME/logs/mods.log`
+| Location | Name | Description |
+| -------- | ---- | ----------- |
+| `%appdata%/GAMENAME/logs/godot.log` | godot.log | Godot's native log file |
+| `%appdata%/GAMENAME/logs/mods.log`  | mods.log  | Custom file created by ModLoader. HAs timestamps and excludes `print` logs |
 
 For example, Brotato's logs are here:
 
@@ -20,20 +18,20 @@ For example, Brotato's logs are here:
 
 ## Verbosity
 
-ModLoader only logs errors by default, so logging for other levels of verbosity needs to be enabled.
+ModLoader only logs errors by default, so logging for other levels of verbosity needs to be enabled with CLI args.
 
-Log verbosity levels are enabled with CLI args. Each level of verbosity includes the previous levels (eg. logging DEBUG will also log INFO and WARNING)
-
-### CLI Args
+Each level of verbosity includes the previous levels (eg. logging DEBUG will also log INFO and WARNING)
 
 Enabling a higher verbosity logging level will enable all logging for the level(s) below it.
 
+### CLI Args
+
 | Arg    | Level   |
 | ------ | ------- |
-| `-vvv` | Debug   |
-| `-vv`  | Info    |
-| `-v`   | Warning |
 | *na*   | Error *(always enabled)* |
+| `-v`   | Warning |
+| `-vv`  | Info    |
+| `-vvv` | Debug   |
 
 ## Methods
 
