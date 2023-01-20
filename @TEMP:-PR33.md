@@ -140,69 +140,7 @@ place it inside the `mods-unpacked` directory alongside the game executable (see
 
 ### Structure
 
-Mod ZIPs should have the structure shown below. The name of the ZIP is arbitrary.
-
-```
-yourmod.zip
-├───.import
-└───mods-unpacked
-    └───Author-ModName
-        ├───mod_main.gd
-        └───manifest.json
-```
-
-> `Notes on .import`
-> 
-> Adding the .import directory is only needed when your mod adds content such as PNGs and sound files. 
-> In these cases, your mod's .import folder should **only** include your custom assets, and should not 
-> include any vanilla files.
-> 
-> You can copy your custom assets from your project's .import directory. They can be easily identified by sorting by date. 
-> To clean up unused files, it's helpful to delete everything in .import that's not vanilla, then run the game again, 
-> which will re-create only the files that are actually used.
-
-
-### Required Files
-
-Mods you create must have the following 2 files:
-
-- `mod_main.gd` - The init file for your mod.
-- `manifest.json` - Metadata for your mod (see below).
-
-**Example `manifest.json`**
-
-```json
-{
-    "name": "ModName",
-    "version": "1.0.0",
-    "description": "Mod description goes here",
-    "website_url": "https://github.com/example/repo",
-    "dependencies": [
-		"Add IDs of other mods here, if your mod needs them to work"
-    ],
-    "extra": {
-        "godot": {
-            "id": "AuthorName-ModName",
-            "incompatibilities": [
-				"Add IDs of other mods here, if your mod conflicts with them"
-			],
-            "authors": ["AuthorName"],
-            "compatible_game_version": ["0.6.1.6"]
-        }
-    }
-}
-```
-
-> `Notes`
-> 
-> Some properties in the JSON are not checked in the code, and are only used for reference by yourself and your mod's users. These are:
-> 
-> - `version`
-> - `compatible_game_version`
-> - `authors`
-> - `description`
-> - `website_url`
-
+See [Mod Files](Mod-Files).
 
 
 
