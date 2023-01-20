@@ -24,8 +24,6 @@ Each level of verbosity includes the previous levels (eg. logging DEBUG will als
 
 Enabling a higher verbosity logging level will enable all logging for the level(s) below it.
 
-### CLI Args
-
 | Arg    | Level   |
 | ------ | ------- |
 | *na*   | Error *(always enabled)* |
@@ -34,8 +32,6 @@ Enabling a higher verbosity logging level will enable all logging for the level(
 | `-vvv` | Debug   |
 
 ## Methods
-
-### List
 
 All methods take the form of `ModLoaderUtils.METHOD`, eg. `ModLoaderUtils.log_info`.
 
@@ -48,8 +44,6 @@ All methods take the form of `ModLoaderUtils.METHOD`, eg. `ModLoaderUtils.log_in
 | `ModLoaderUtils.log_success` | Info    | `SUCCESS`      | Logs the message |
 | `ModLoaderUtils.log_debug`   | Debug   | `DEBUG`        | Logs the message |
 | `ModLoaderUtils.log_debug_json_print` | Debug | `DEBUG` | Logs the message. Logs the 2nd arg `JSON.print` |
-
-### Arguments
 
 All methods take arguments like this:
 
