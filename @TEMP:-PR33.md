@@ -59,7 +59,7 @@ Mods come in the form of ZIP files. To use them, simply put your mod ZIP in a fo
 
 You should not unzip the mod. If you do, it won't work.
 
-#### Security Basics
+### Security Basics
 
 When downloading a mod, always keep the basics in mind: 
 
@@ -131,73 +131,63 @@ First off, if the game you want to mod does not have this ModLoader installed al
 Second off, there are some limitations if that's the case. There is no way to modify autoload (singleton) behavior, since the load order of 
 them can't be overridden due to some strange behavior in Godot's way of overriding them.
 
-#### Where to start?
-
-Download the starterkit mod fitting your game from this repository [Starter Kit Mods]()
+To get started, download the starterkit mod fitting your game from this repository [Starter Kit Mods](#) [link pending]
 place it inside the `mods-unpacked` directory alongside the game executable (see [Folder locations](#folder-locations))
 
 > `Note:`
 > Due to packs overriding stuff when loaded in the editor, you will have to unzip and place all mods that you want to have active during 
 > development (dependencies and so on) in `/mods-unpacked` 
 
-### Structure
-
-See [Mod Files](Mod-Files).
-
-
 
 ## For Game Developers
 
-### How to integrate the ModLoader into a game
+To integrate the ModLoader into a game, register the `ModLoader` script as an autoload. All helper classes will automatically be set as global classes by Godot. See [Godot Project Setup](Godot-Project-Setup) for more info.
 
-If the ModLoader is integrated into the source, the `--script` flag to use and set up the mod loader will not be necessary. This is the most optimal way to use it. 
-To do that, you only have to add the `ModLoader` as the first autoload.
+*If the ModLoader is integrated into the source, the `--script` flag to use and set up the mod loader will not be necessary. This is the most optimal way to use it. To do that, you only have to add the `ModLoader` as the first autoload.*
 
-To properly do it, you will have to register the `ModLoader` script as an autoload. All helper classes will automatically be set as global classes by Godot.
 
 
 ## For Mod Loader Developers
 
-### Clean Setup
+Download the files from the repo and add them to your project, as per the guide in See [Godot Project Setup](Godot-Project-Setup).
 
-Clone this repository.
-The easiest way to keep git and the games you are working in clean, is to symbolically 
-link the `mod_loader_tools` directory into the `addons` folder of any Godot project, 
-or to symlink the `addons` folder besides any Godot game executable 
+Alternatively, you can clone the repo and create a symlink to it. To do this, and symbolically link (symlink) the `addons/mod_loader` directory into the `addons` folder of any Godot project. Or you can symlink the `addons` folder besides any Godot game executable.
 
-Windows 
+In these examples, `<MOD_LOADER_PATH>` is the path to your cloned repo's `addons/mod_loader` directory, while `<ADDONS_PATH>` is the path to the `addons` directory in your project.
+
+**Windows:**
+
 ```shell
-mklink \d <path to godot-mod-loader/addons/mod_loader_tools> <path to addons>
+mklink \d <MOD_LOADER_PATH> <ADDONS_PATH>
 ```
-Mac/Linux
+
+**Mac/Linux:**
+
 ```shell
-ln -s <path to godot-mod-loader/addons/mod_loader_tools> <path to addons>
+ln -s <MOD_LOADER_PATH> <ADDONS_PATH>
 ```
 
 This way you can edit the mod loader any game (even multiple at once) while source control and all the other documents
 can stay in the directory you cloned them into.
 
 
-## For Everyone
+## Miscellaneous
 
 ### Folder locations
 
 **Game Executable:**
 
-Right-click the game on steam > press `manage` > press `browse local files`. You should be within a folder with the same name as the game.
+Right-click the game in Steam > Click *Manage* > *Browse Local Files*. This will open the game's folder.
 
-(for macOS the actual executable is in `/Contents/MacOS` within that folder, but you are still at the right place, 
-only the override needs to be placed there, everything else goes right here)
-
+*Note: For macOS, the actual executable is in `/Contents/MacOS` within that folder, but you are still at the right place. Only the override needs to be placed there, everything else goes right here.*
 
 **User Data:**
+
 - Windows: `%appdata%\Godot\app_userdata\<game name>`
   - Linux: `~/.local/share/godot/app_userdata/<game name>`
   - Mac: `~/Library/Application Support/Godot/app_userdata/<game name>`
 
+**Note:**
 
-> `Note:` 
-> Opening the Godot Project with the `override.cfg` file present can lead to Godot setting all 
-> those values in the project settings, especially in 3.4. 
-> This is a bug (https://github.com/godotengine/godot/issues/30912). Opening the project after that 
-> will not revert those changes. It is the quickest way to set up the loader, but can also lead to confusion.
+- Opening the Godot Project with the `override.cfg` file present can lead to Godot setting all those values in the project settings, especially in 3.4. 
+- This is a bug (https://github.com/godotengine/godot/issues/30912). Opening the project after that will not revert those changes. It is the quickest way to set up the loader, but can also lead to confusion.
