@@ -35,25 +35,7 @@ Enabling a higher verbosity logging level will enable all logging for the level(
 | `-v`   | Warning |
 | *na*   | Error *(always enabled)* |
 
-### Editor
-
-When running in the editor, ModLoader always logs everything (ie. up to the "DEBUG" level).
-
-ModLoader also uses `assert` in a few places, eg. when validating that your mods have the correct files in the right places. This will trigger a fatal error if the validation fails, and the error will be shown in the editor console. This may seem inconvenient, but it's a great way to get immediate feedback when you mod is, for example, missing a mandatory file, without needing to identify and debug the issue yourself.
-
-Fatal crashes triggered by `assert` will **only happen in the editor**. If you're testing/playing mods outside of it, the game will continue running as usual.
-
 ## Methods
-
-### Arguments
-
-All methods take arguments like this:
-
-`ModLoaderUtils.METHOD(message: String, mod_name: String)`
-
-The only exception is `log_debug_json_print`, which takes arguments like this, where `json_printable` is an object that can be printed as JSON:
-
-`ModLoaderUtils.log_debug_json_print(message: String, json_printable, mod_name: String)`
 
 ### List
 
@@ -68,3 +50,21 @@ All methods take the form of `ModLoaderUtils.METHOD`, eg. `ModLoaderUtils.log_in
 | `log_success` | Info    | `SUCCESS`      | Logs the message. |
 | `log_debug`   | Debug   | `DEBUG`        | Logs the message. |
 | `log_debug_json_print` | Debug | `DEBUG` | Logs the message formatted with [method JSON.print]. |
+
+### Arguments
+
+All methods take arguments like this:
+
+`ModLoaderUtils.METHOD(message: String, mod_name: String)`
+
+The only exception is `log_debug_json_print`, which takes arguments like this, where `json_printable` is an object that can be printed as JSON:
+
+`ModLoaderUtils.log_debug_json_print(message: String, json_printable, mod_name: String)`
+
+## Editor
+
+When running in the editor, ModLoader always logs everything (ie. up to the "DEBUG" level).
+
+ModLoader also uses `assert` in a few places, eg. when validating that your mods have the correct files in the right places. This will trigger a fatal error if the validation fails, and the error will be shown in the editor console. This may seem inconvenient, but it's a great way to get immediate feedback when you mod is, for example, missing a mandatory file, without needing to identify and debug the issue yourself.
+
+Fatal crashes triggered by `assert` will **only happen in the editor**. If you're testing/playing mods outside of it, the game will continue running as usual.
