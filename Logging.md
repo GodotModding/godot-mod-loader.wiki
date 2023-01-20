@@ -9,7 +9,7 @@ Logging is done in two places by ModLoader. Replace `GAMENAME` with the program'
 | Location | Name | Description |
 | -------- | ---- | ----------- |
 | `%appdata%/GAMENAME/logs/godot.log` | godot.log | Godot's native log file |
-| `%appdata%/GAMENAME/mods.log`  | mods.log  | Custom file created by ModLoader. HAs timestamps and excludes `print` logs |
+| `%appdata%/GAMENAME/mods.log`  | mods.log  | Custom file created by ModLoader. <br>Has timestamps and excludes `print` logs |
 
 For example, Brotato's logs are here:
 
