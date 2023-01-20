@@ -22,7 +22,7 @@ ModLoader only logs errors by default, so logging for other levels of verbosity 
 
 Each level of verbosity includes the previous levels (eg. logging DEBUG will also log INFO and WARNING)
 
-Enabling a higher verbosity logging level will enable all logging for the level(s) below it.
+Enabling a lower verbosity logging level will enable all logging for the level(s) above it.
 
 | Arg    | Level   |
 | ------ | ------- |
