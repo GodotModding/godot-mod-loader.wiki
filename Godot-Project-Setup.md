@@ -3,8 +3,7 @@ To install ModLoader into your project:
 1. Create a folder called `addons` to your project, and add the *mod_loader* folder to it
 1. Add *mod_loader.gd* to your project's Autoload settings:
     - Project > Project Settings > Autoload
-    - At the top left, click the folder icon next to Path.
-    - Browse to *mod_loader.gd* and select it.
+    - At the top left, click the folder icon next to Path. Browse to *mod_loader.gd* and select it.
     - At the top right, `ModLoader` will be shown in the "Node Name" field. Click Add.
 1. Move ModLoader to the top of your autoloads list.
 1. Click Close.
