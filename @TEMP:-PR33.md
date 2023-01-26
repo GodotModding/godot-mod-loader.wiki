@@ -31,7 +31,7 @@ A general purpose mod-loader for GDScript-based Godot Games.
 ### Mod Loader Setup
 If the game you want to mod does not natively use this ModLoader, you will have to complete two steps to set it up:
 1. Place the `/addons` folder from the ModLoader next to the executable of the game you want to mod.
-2. set this flag `--script addons/mod_loader_tools/mod_loader_setup_helper.gd`
+2. set this flag `--script addons/mod_loader/mod_loader_setup.gd`
    - Steam: right-click the game in the game list > press `properties` > enter in `startup options` 
    - Godot: Project Settings > press `Editor` > enter in `Main Run Args`
    - Other: Search for "set launch (or command line) parameters [your platform]"
