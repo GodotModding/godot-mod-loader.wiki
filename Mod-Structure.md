@@ -67,6 +67,10 @@ If you want to rename existing assets to include a `modname_*` prefix (as per *[
 
 1. Rename the files themselves.
     - Windows has a "PowerToy" ([download](https://learn.microsoft.com/en-us/windows/powertoys/)/[repo](https://learn.microsoft.com/en-us/windows/powertoys/)) called [Power Rename](https://learn.microsoft.com/en-us/windows/powertoys/powerrename) that will let you do this quickly, and it [supports regex](https://learn.microsoft.com/en-us/windows/powertoys/powerrename#regular-expressions).
+    - To rename with PowerRename:
+        - Enable the "Use regular expressions" option
+        - Search string: `([A-z0-9_!-]+).png`
+        - Replace string: `modname_$1.png`
 2. Update the resource paths.
     - You can use VS Code to do this, as its search and replace also supports regex.
 
