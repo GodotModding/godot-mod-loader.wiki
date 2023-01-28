@@ -27,7 +27,7 @@ func _init(modLoader = ModLoader):
 	modLoader.install_script_extension(ext_dir + "main.gd")
 
 	# Add translations
-	modLoader.add_translation_from_resource(trans_dir + "translations/bfx.en.translation")
+	modLoader.add_translation_from_resource(trans_dir + "translations/modname_text.en.translation")
 
 
 func _ready():
