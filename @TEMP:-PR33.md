@@ -82,19 +82,8 @@ Legitimate sources include the Steam Workshop and Thunderstore, but note that ev
 ### Development Setup
 
 **Prerequisites**
-- [Godot RE (Reverse Engineering) Tools](https://github.com/bruvzg/gdsdecomp/releases)
-  - [The Godot game engine](https://godotengine.org/download) in the version mentioned by GDRE (probably 3.5)
-
-**Decompiling the game you want to mod**
-   1. Open up Godot RE Tools
-   2. (top left) press `Godot RE Tools` and then `recover project`
-   3. navigate to the game folder (or paste the path into the top input)
-   4. select the `.exe` (Windows) or `.pck` (Mac) or, most likely, `.x86_64` (Linux)
-   5. enter a destination folder for the decompiled game
-   6. press `full recovery`, wait till done
-
-Congratulations! You've successfully decompiled the game. 
-> `Note:` do not share any of these files unless you get explicit permission from the developer
+- [Decompiled game](https://github.com/GodotModding/godot-mod-loader/wiki/Godot-Project-Setup#decompiling-games)
+- [The Godot game engine](https://godotengine.org/download) in the version mentioned by GDRE (probably 3.5)
 
 **Running the game from the Godot editor**
 
@@ -103,26 +92,7 @@ When opening the project for the first time:
 Select the `project.godot` file and press `open and edit`.
   - To run the game, press the Play triangle button in the top right.
 
-> `Note for Steam Games:`
-> 
-> Most Steam games use a special SDK for achievements and such. 
-> For us, that isn't relevant, but it will cause errors. 
-> There are two ways to get around them which depend on personal preference.
-> 1. Use a special version of Godot (download: https://godotsteam.com/) or
-> 2. just comment the code away.
-> You will have to run the game a bunch of times and every time it crashes, 
-> comment it out. If you have to remove a full function, instead if removing it and having 
-> to track where it is called, you can just use the keyword `pass` to make it do nothing.
-> 
-> ```gdscript
-> func _ready():
-> 	load_save()
-> #	Steam.connect("overlay_toggled", self, "steam_overlay_toggled")
-> 
-> func _on_reset_achievements_button_pressed():
-> 	pass
-> #	Steam.resetAllStats(true)
-> ```
+
 
 
 ### Developing a Mod
@@ -155,7 +125,9 @@ Alternatively, you can clone the repo and create a symlink to it. To do this, an
 
 In these examples, `<MOD_LOADER_PATH>` is the path to your cloned repo's `addons/mod_loader` directory, while `<ADDONS_PATH>` is the path to the `addons` directory in your project.
 
-**Windows:**
+**~~Windows:~~**
+
+Note: Symlinks have issues with Godot on Windows, using them is not recommended
 
 ```shell
 mklink \d <MOD_LOADER_PATH> <ADDONS_PATH>
