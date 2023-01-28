@@ -1,3 +1,7 @@
+If you don't have your project set up yet, see [Decompiling Games](#decompiling-games) and [GodotSteam](#godotsteam) below.
+
+## Install ModLoader
+
 To install ModLoader into your project:
 
 1. Create a folder called `addons` to your project, and add the *mod_loader* folder to it
@@ -11,6 +15,23 @@ To install ModLoader into your project:
 ![Autoload Settings](https://user-images.githubusercontent.com/43499897/213765493-a860cacf-1b16-43bc-95b8-0f6aae4924ba.png)
 
 *Shown above: Adding ModLoader to the autoload settings for the game Brotato*
+
+## Decompiling Games
+
+Use [GDRETools](https://github.com/bruvzg/gdsdecomp) to decompile a game. This will give you the full project file.
+
+- Open GDRETools and click *RE Tools* > *Recover Project*. Specify the PCK location, then the export location.
+- If your PCK is embedded in the EXE, use [GodotPCKExplorer](https://github.com/DmitriySalnikov/GodotPCKExplorer) to extract it first.
+
+To edit the project in Godot, you'll need to use the same Godot version the game was originally built in. GDRETools will tell you the version after decompiling. 
+
+To get started, launch the Godot editor and import the project.
+
+## GodotSteam
+
+The standard version of Godot doesn't have native support for the Steam SDK. This means that, if the game you're editing has Steam support, it probably won't run. To solve this, use a modified version of the Godot editor called [GodotSteam](https://github.com/Gramps/GodotSteam).
+
+Make sure you read GodotSteam's [docs on exporting](https://gramps.github.io/GodotSteam/tutorials-exporting-shipping.html), because there are some limitations and caveats (eg. you can't use the "''Export with Debug''" option, and you need to set up your export templates manually).
 
 <br>
 
