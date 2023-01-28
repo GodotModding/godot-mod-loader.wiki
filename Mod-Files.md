@@ -11,14 +11,14 @@ See [API Methods](API-Methods) for more info.
 extends Node
 
 const MOD_DIR = "AuthorName-ModName/"
-const LOG_NAME = "AuthorName-ModName"
+const MYMODNAME_LOG = "AuthorName-ModName"
 
 var dir = ""
 var ext_dir = ""
 var trans_dir = ""
 
 func _init(modLoader = ModLoader):
-	modLoader.mod_log("Init", LOG_NAME)
+	modLoader.mod_log("Init", MYMODNAME_LOG)
 	dir = modLoader.UNPACKED_DIR + MOD_DIR
 	ext_dir = dir + "extensions/"
 	trans_dir = dir + "translations/"
@@ -31,7 +31,7 @@ func _init(modLoader = ModLoader):
 
 
 func _ready():
-	ModLoader.mod_log("Done", LOG_NAME)
+	ModLoader.mod_log("Done", MYMODNAME_LOG)
 ```
 
 ## manifest.json
