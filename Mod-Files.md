@@ -18,7 +18,7 @@ var ext_dir = ""
 var trans_dir = ""
 
 func _init(modLoader = ModLoader):
-	modLoader.mod_log("Init", MYMODNAME_LOG)
+	ModLoaderUtils.log_info("Init", MYMODNAME_LOG)
 	dir = modLoader.UNPACKED_DIR + MOD_DIR
 	ext_dir = dir + "extensions/"
 	trans_dir = dir + "translations/"
@@ -31,7 +31,7 @@ func _init(modLoader = ModLoader):
 
 
 func _ready():
-	ModLoader.mod_log("Done", MYMODNAME_LOG)
+	ModLoaderUtils.log_info("Done", MYMODNAME_LOG)
 ```
 
 ## manifest.json
