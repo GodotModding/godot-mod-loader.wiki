@@ -60,6 +60,14 @@ func _ready():
 }
 ```
 
+## Tips & Best Practices
+
+GDScript has a style guide you can read [here](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html). Following the guide will help your code be more consistent, and make it easier to maintain and expand by other modders.
+
+When naming files, use snake_case, and only use the characters `A-z`, `0-9`, and `_`. 
+
+*Note: ModLoader mods use hyphens (`-`) for mod names, but they shouldn't be used in any other case.*
+
 <div align="center">
 
 **Next: [API Methods](API-Methods)**
