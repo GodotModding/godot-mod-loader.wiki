@@ -6,7 +6,7 @@ ModLoader can't support global classes, because they're registered in a settings
 
 ## Child Nodes
 
-When your mod is initialised it's added as a child to the **ModLoader** node (shown left). Yyou can also add additional *child nodes* to your mod's node if you wish (shown right):
+When your mod is initialised it's added as a child to the **ModLoader** node (shown left). You can also add additional *child nodes* to your mod's node if you wish (shown right):
 
 ![scene-tree](https://user-images.githubusercontent.com/43499897/215287897-b4c85c3c-00fc-4b7a-987a-2ad9ecb74a10.PNG) ![scene-tree-child](https://user-images.githubusercontent.com/43499897/215288281-d9e7c14a-1658-4400-a3fc-bf121e884a65.PNG)
 
