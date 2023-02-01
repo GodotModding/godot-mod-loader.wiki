@@ -36,8 +36,6 @@ func _ready():
 
 ## manifest.json
 
-Note: This uses the structure of [Thunderstore packages](https://thunderstore.io/package/create/docs/), which means you can use the same manifest.json for both your mod and your Thunderstore package.
-
 ```json
 {
 	"name": "ModName",
@@ -61,6 +59,8 @@ Note: This uses the structure of [Thunderstore packages](https://thunderstore.io
 	}
 }
 ```
+
+Note: This uses the structure of [Thunderstore packages](https://thunderstore.io/package/create/docs/), which means you can use the same manifest.json for both your mod and your Thunderstore package.
 
 ## Tips & Best Practices
 
