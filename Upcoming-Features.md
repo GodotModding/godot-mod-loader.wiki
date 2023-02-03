@@ -2,4 +2,4 @@ This page documents features that are currently only on the [`develop`](https://
 
 ## overwrites.gd
 
-- See: [#74](https://github.com/GodotModding/godot-mod-loader/pull/74)
+- See: PR [#74](https://github.com/GodotModding/godot-mod-loader/pull/74) + Issue [#14](https://github.com/GodotModding/godot-mod-loader/issues/14)
