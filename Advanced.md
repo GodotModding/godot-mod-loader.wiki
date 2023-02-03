@@ -2,7 +2,7 @@ This page covers advanced techniques for mod making.
 
 ## Global Classes
 
-ModLoader can't support global classes, because they're registered in a settings file stored inside the binary itself. This may change at a later date, but for now, you can work around this limitation with child nodes.
+ModLoader can't support global classes, because they're registered in a settings file stored inside the binary itself. This means that you can't expose a global class for other dependent mods to use. However, you can work around this limitation by exposing the class as a child node (see below).
 
 ## Child Nodes
 
