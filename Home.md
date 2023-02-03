@@ -8,6 +8,16 @@ This wiki covers aspects of ModLoader in depth.
 1. Use the [API Methods](API-Methods)
 1. Use the [Logs](Logging)
 
+## Extras
+
+- [Config JSON](config-json)
+- [Advanced](advanced)
+
+## Versions & Releases
+
+- [Breaking Changes](breaking-changes)
+- [Upcoming Features](upcoming-features)
+
 ## Credits
 
 ModLoader is based on the brilliant work done for [Delta-V-Modding](https://gitlab.com/Delta-V-Modding/Mods).
