@@ -34,6 +34,8 @@ func _ready():
 	ModLoaderUtils.log_info("Done", MYMODNAME_LOG)
 ```
 
+> ⚠ **Warning**: The const variable you use to log (`MYMODNAME_LOG` in the example above) should **always** be unique to your own mod, in every file you use it. Otherwise, if another mod uses that same variable, you'll get an error.
+
 ## manifest.json
 
 ```json
@@ -60,7 +62,7 @@ func _ready():
 }
 ```
 
-Note: This uses the structure of [Thunderstore packages](https://thunderstore.io/package/create/docs/), which means you can use the same manifest.json for both your mod and your Thunderstore package.
+> 💡 **Tip**: This uses the structure of [Thunderstore packages](https://thunderstore.io/package/create/docs/), which means you can use the same manifest.json for both your mod and your Thunderstore package.
 
 ## Tips & Best Practices
 
