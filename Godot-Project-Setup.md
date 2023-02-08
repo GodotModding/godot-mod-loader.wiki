@@ -29,7 +29,7 @@ To edit the project in Godot, you'll need to use the same Godot version the game
 
 To get started, launch the Godot editor and import the project.
 
-**NOTE: Do not share any of the game's assets or source code, unless you have explicit permission from the developer to do so. This includes creating a public repo containing the code/assets. Please be respectful to developers.**
+> 🚨 **Important**: Do not share any of the game's assets or source code, unless you have explicit permission from the developer to do so. This includes creating a public repo containing the code/assets. Please be respectful to developers.
 
 ## GodotSteam
 
