@@ -20,10 +20,6 @@ This wiki covers aspects of ModLoader in depth.
 
 ## Credits
 
-ModLoader is based on the brilliant work done for [Delta-V-Modding](https://gitlab.com/Delta-V-Modding/Mods).
+ModLoader is based on the brilliant work done for [Delta-V-Modding](https://gitlab.com/Delta-V-Modding/Mods). 
 
-The core developers are:
-
-- [KANA](https://github.com/GodotModding/godot-mod-loader/commits?author=KANAjetzt), [Darkly77](https://github.com/GodotModding/godot-mod-loader/commits?author=ithinkandicode), [Ste](https://github.com/GodotModding/godot-mod-loader/commits?author=Qubus0), and [otDan](https://github.com/GodotModding/godot-mod-loader/commits?author=otDan)
-
-With additional code contributions by [Dami](https://github.com/GDami).
+The core developers are [KANA](https://github.com/GodotModding/godot-mod-loader/commits?author=KANAjetzt), [Darkly77](https://github.com/GodotModding/godot-mod-loader/commits?author=ithinkandicode), [Ste](https://github.com/GodotModding/godot-mod-loader/commits?author=Qubus0), and [otDan](https://github.com/GodotModding/godot-mod-loader/commits?author=otDan), with additional code contributions by [Dami](https://github.com/GDami).
