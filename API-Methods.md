@@ -61,8 +61,6 @@ Add a translation file, eg "mytranslation.en.translation".
 
 To create a _*.translation_ file, add a CSV to your project's filesystem. The _*.translation_ file be automatically generated in the same directory as your CSV.The translation file should have been created in Godot already (when you add a CSV to the filesystem, such a file will be created for you).
 
-*Note: This function is exclusive to ModLoader, and departs from Delta-V's two functions [addTranslationsFromCSV](https://gitlab.com/Delta-V-Modding/Mods/-/blob/main/MODDING.md#addtranslationsfromcsv) and [addTranslationsFromJSON](https://gitlab.com/Delta-V-Modding/Mods/-/blob/main/MODDING.md#addtranslationsfromjson), which aren't available in ModLoader.*
-
 In your CSV, strings with commas (`,`) must be escaped by wrapping them in double quotes (`"`). If you don't do this, then your string won't load, and it will stop any strings below it from loading.
 
 If *all* of your translatable strings have stopped working, then you have made an error in the path you provided to `add_translation_from_resource`.
