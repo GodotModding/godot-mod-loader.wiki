@@ -1,6 +1,6 @@
 ModLoader supports config files in the JSON format. 
 
-Custom configs can be added by users, to a folder named *configs* (`res://configs`).
+Custom configs can be added by users, to a folder named *configs* (`res://configs`, ie. a folder named `configs` in the game's root directory, where the EXE is).
 
 They are named by the mod ID (eg. `AuthorName-ModName.json`).
 
