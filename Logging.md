@@ -24,12 +24,12 @@ Each level of verbosity includes the previous levels (eg. logging DEBUG will als
 
 Enabling a lower verbosity logging level will enable all logging for the level(s) above it.
 
-| Arg    | Level   |
-| ------ | ------- |
-| *na*   | Error *(always enabled)* |
-| `-v`   | Warning |
-| `-vv`  | Info    |
-| `-vvv` | Debug   |
+| Arg                       | Level   |
+| ------------------------- | ------- |
+| *na*                      | Error *(always enabled)* |
+| `-v` or `--log-warning`   | Warning |
+| `-vv` or `--log-info`     | Info    |
+| `-vvv` or `--log-debug`   | Debug   |
 
 ## Methods
 
