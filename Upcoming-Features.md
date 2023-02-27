@@ -2,6 +2,16 @@ This page cover features that are currently only on the [`develop`](https://gith
 
 When features here are merged into [`main`](https://github.com/GodotModding/godot-mod-loader/tree/main) and published in a [release](https://github.com/GodotModding/godot-mod-loader/releases), their content will be moved to the proper location.
 
+## Settings
+
+*via [PR #XX](#)*
+
+You can change various ModLoader settings through Godot's own GUI. In *mod_loader/settings* there's a file called *settings_current.tres*. It has one exported variable, `current_settings`. You can add a custom settings resource to this file (by dragging and dropping the resource file into the box labelled "Current Settings").
+
+The directory called `settings_examples` has various examples you can use, for different use cases.
+
+Note: ATOW, only 1 setting is supported (`enable_mods`). This will change as the Settings feature is developed further.
+
 
 ## Config JSON
 
