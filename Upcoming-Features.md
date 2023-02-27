@@ -8,7 +8,11 @@ When features here are merged into [`main`](https://github.com/GodotModding/godo
 
 You can change various ModLoader settings through Godot's own GUI. In *mod_loader/settings* there's a file called *settings_current.tres*. It has one exported variable, `current_settings`. You can add a custom settings resource to this file (by dragging and dropping the resource file into the box labelled "Current Settings").
 
-The directory called `settings_examples` has various examples you can use, for different use cases.
+![ml-settings-current](https://user-images.githubusercontent.com/43499897/221459773-81400cd9-f4da-4ef2-8898-652e14b6e339.png)
+
+The directory called `settings_examples` has various examples you can use, for different use cases. You can either use one of these examples, or create your own.
+
+![ml-settings-v1](https://user-images.githubusercontent.com/43499897/221459830-b210f338-ac24-44a9-a6e3-94aad4a621ff.png)
 
 Note: ATOW, only 1 setting is supported (`enable_mods`). This will change as the Settings feature is developed further.
 
