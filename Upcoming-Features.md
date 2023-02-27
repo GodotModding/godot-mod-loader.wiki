@@ -138,12 +138,12 @@ var my_string = "hello world"
 ModLoader.save_string_to_file(my_string, "user://custom_1.txt")
 ```
 
-### save_dictionary_to_file
+### save_dictionary_to_json_file
 
 ```gdscript
-save_dictionary_to_file(data, filepath)
+save_dictionary_to_json_file(data, filepath)
 
-func save_dictionary_to_file(
+func save_dictionary_to_json_file(
 	data: Dictionary,
 	filepath: String
 ) -> bool
@@ -155,7 +155,7 @@ func save_dictionary_to_file(
 var my_dictionary = {
 	"foo": "bar"
 }
-ModLoader.save_dictionary_to_file(my_dictionary, "user://custom_2.json")
+ModLoader.save_dictionary_to_json_file(my_dictionary, "user://custom_2.json")
 ```
 
 
