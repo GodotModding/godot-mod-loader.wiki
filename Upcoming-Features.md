@@ -13,13 +13,11 @@ When features here are merged into [`main`](https://github.com/GodotModding/godo
 
 *via [PR #145](https://github.com/GodotModding/godot-mod-loader/pull/145)*
 
-You can change various ModLoader options through Godot's own GUI. In *mod_loader/options* there's a file called *options_current.tres*. It has one exported variable, `current_options`. You can add a custom optionsresource to this file (by dragging and dropping the resource file into the box labelled "Current Options").
+You can change various ModLoader options through Godot's own GUI. In *mod_loader/options* there's a file called *options_current.tres*. You can edit the profile by either clicking on it in the *options_current.tres* file (as shown below), or by editing the currently active profile in the `profiles` directory.
 
-![ml-options-current](https://user-images.githubusercontent.com/43499897/221462836-fa58a8d5-b5c2-4a5a-9d08-f1c7f0f25835.png)
+![ml-options-v2-current](https://user-images.githubusercontent.com/43499897/221574919-857fb0a9-46a5-457b-b93c-c6595f0f6464.png)
 
-The directory called `options_examples` has various examples you can use, for different use cases. You can either use one of these examples, or create your own.
-
-![ml-options](https://user-images.githubusercontent.com/43499897/221462856-4e50cc42-eeec-4adc-8345-fed11ebc75a6.png)
+The directory called `profiles` has various option profiles that you can quickly swap between. The profile named `current` is used by default. To use a different profile, drag an drop it onto the box labelled "Current Options" in *options_current.tres*. 
 
 Note: ATOW, only 1 option is supported (`enable_mods`). This will change as the Options feature is developed further.
 
