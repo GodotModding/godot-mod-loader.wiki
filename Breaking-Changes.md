@@ -1,5 +1,12 @@
 This page lists any breaking changes that occur with ModLoader releases.
 
+## [v5.0.1](https://github.com/GodotModding/godot-mod-loader/releases/tag/v5.0.1)
+
+New validation may make existing mods invalid:
+
+- [#71](https://github.com/GodotModding/godot-mod-loader/pull/71) - Disallow leading zeros and overly long versions
+- [#91](https://github.com/GodotModding/godot-mod-loader/pull/91) - Mod IDs listed in a mod manifest's `dependencies` and `incompatibilities` are now validated
+
 ## [v4.0.0](https://github.com/GodotModding/godot-mod-loader/releases/tag/v4.0.0)
 
 - ModLoader has been moved to the `res://addons/` directory. 
