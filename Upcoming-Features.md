@@ -4,15 +4,15 @@ When features here are merged into [`main`](https://github.com/GodotModding/godo
 
 ## Options
 
-*via [PR #XX](#)*
+*via [PR #145](https://github.com/GodotModding/godot-mod-loader/pull/145)*
 
 You can change various ModLoader options through Godot's own GUI. In *mod_loader/options* there's a file called *options_current.tres*. It has one exported variable, `current_options`. You can add a custom optionsresource to this file (by dragging and dropping the resource file into the box labelled "Current Options").
 
-![ml-options-current](https://user-images.githubusercontent.com/43499897/221459773-81400cd9-f4da-4ef2-8898-652e14b6e339.png)
+![ml-options-current](https://user-images.githubusercontent.com/43499897/221462836-fa58a8d5-b5c2-4a5a-9d08-f1c7f0f25835.png)
 
 The directory called `options_examples` has various examples you can use, for different use cases. You can either use one of these examples, or create your own.
 
-![ml-options-v1](https://user-images.githubusercontent.com/43499897/221459830-b210f338-ac24-44a9-a6e3-94aad4a621ff.png)
+![ml-options](https://user-images.githubusercontent.com/43499897/221462856-4e50cc42-eeec-4adc-8345-fed11ebc75a6.png)
 
 Note: ATOW, only 1 option is supported (`enable_mods`). This will change as the Options feature is developed further.
 
