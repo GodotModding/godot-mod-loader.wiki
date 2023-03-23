@@ -1,4 +1,4 @@
-ModLoader supports the following command line arguments:
+### ModLoader supports the following command line arguments:
 
 | Arg | Info |
 | --- | ---- |
@@ -6,7 +6,7 @@ ModLoader supports the following command line arguments:
 | `--configs-path` | Override the path to the config JSONs dir. Default path is `res://configs` |
 | `--log-dev`      | Enable developer logging. This is more verbose and can be used with the func `dev_log`. |
 
-Command line arguments related to the ModLoader setup:
+### Command line arguments related to the ModLoader setup:
 | Arg | Info |
 | --- | ---- |
 | `--script addons/mod_loader/mod_loader_setup.gd`      | Use this startup flag to enable the self setup. |
