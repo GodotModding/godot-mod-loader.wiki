@@ -31,6 +31,14 @@ Enabling a lower verbosity logging level will enable all logging for the level(s
 | `-vv` or `--log-info`     | Info    |
 | `-vvv` or `--log-debug`   | Debug   |
 
+## Ignoring logs
+
+You can ignore logs from a specific log name by using the `--log-ignore` flag.  
+For multiple names, you can either use quotation marks or not use spaces after the comma.
+
+`--log-ignore="ModLoader, ModLoader:ModData"`  
+`--log-ignore=ModLoader,ModLoader:ModData`
+
 ## Methods
 
 All methods take the form of `ModLoaderUtils.METHOD`, eg. `ModLoaderUtils.log_info`.
