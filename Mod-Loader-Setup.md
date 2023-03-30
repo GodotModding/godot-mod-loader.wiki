@@ -1,7 +1,11 @@
 # Mod Loader Setup
-If the game you want to mod does not natively use this ModLoader, you will have to complete two steps to set it up:
+
+If the game you want to mod does not natively use this ModLoader, you will have to complete a few steps to set it up:  
+`Note:` Folder locations listed below
+
+1. Download the latest release of the ModLoader
 1. Place the `/addons` folder from the ModLoader next to the executable of the game you want to mod.
-2. set this flag `--script addons/mod_loader/mod_loader_setup.gd`
+1. set this flag `--script addons/mod_loader/mod_loader_setup.gd`
    - Steam: right-click the game in the game list > press `properties` > enter in `startup options` 
    - Other: Search for "set launch (or command line) parameters [your platform]"
 
@@ -33,3 +37,17 @@ For more details check Godot's [ProjectSettings Docs](https://docs.godotengine.o
 Please consider upvoting this proposal so modding becomes easier for everyone :)*
 
 
+## Folder locations
+
+**Game Executable:**
+
+Right-click the game in Steam > Click *Manage* > *Browse Local Files*. This will open the game's folder.
+
+*Note: For macOS, the actual executable is in `/Contents/MacOS` within that folder, but you are still at the right place.  
+Only the override will be placed there, everything else goes right here.*
+
+**User Data:**
+
+- Windows: `%appdata%\Godot\app_userdata\<game name>`
+- Linux: `~/.local/share/godot/app_userdata/<game name>`
+- Mac: `~/Library/Application Support/Godot/app_userdata/<game name>`
