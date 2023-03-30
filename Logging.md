@@ -34,9 +34,8 @@ Enabling a lower verbosity logging level will enable all logging for the level(s
 ## Ignoring logs
 
 You can ignore logs from a specific log name by using the `--log-ignore` flag.  
-For multiple names, you can either use quotation marks or not use spaces after the comma.
-
-`--log-ignore="ModLoader, ModLoader:ModData"`  
+For multiple names, list them separated by commas. Do not use spaces after each comma.
+  
 `--log-ignore=ModLoader,ModLoader:ModData`
 
 ## Methods
