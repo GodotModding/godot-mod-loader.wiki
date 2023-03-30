@@ -127,7 +127,7 @@ In these examples, `<MOD_LOADER_PATH>` is the path to your cloned repo's `addons
 
 **~~Windows:~~**
 
-Note: Symlinks have issues with Godot on Windows, using them is not recommended
+Note: Symlinks can have some issues with Godot on Windows. 
 
 ```shell
 mklink \d <MOD_LOADER_PATH> <ADDONS_PATH>
@@ -156,8 +156,8 @@ Right-click the game in Steam > Click *Manage* > *Browse Local Files*. This will
 **User Data:**
 
 - Windows: `%appdata%\Godot\app_userdata\<game name>`
-  - Linux: `~/.local/share/godot/app_userdata/<game name>`
-  - Mac: `~/Library/Application Support/Godot/app_userdata/<game name>`
+- Linux: `~/.local/share/godot/app_userdata/<game name>`
+- Mac: `~/Library/Application Support/Godot/app_userdata/<game name>`
 
 **Note:**
 
