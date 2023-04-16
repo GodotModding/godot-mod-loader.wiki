@@ -3,7 +3,8 @@ This wiki covers aspects of ModLoader in depth.
 ## Getting Started
 
 ### Mod Developer?
-1. [Add ModLoader to your Godot Project](Godot-Project-Setup).
+1. [Set up](Godot-Project-Setup) your Godot project for modding
+    1. [Decompiling a Game](Godot-Project-Setup#decompiling-games)
 1. Create your [Mod Structure](Mod-Structure)
 1. Create your [Mod Files](Mod-Files)
 1. Use the [API Methods](API-Methods)
