@@ -1,4 +1,6 @@
-Use these when creating your mods.
+Use these when creating your mods. 
+
+*For logging methods, see [[Logging#methods]].*
 
 ## Overview
 
