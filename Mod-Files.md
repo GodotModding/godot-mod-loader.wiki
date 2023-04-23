@@ -10,7 +10,7 @@ See [API Methods](API-Methods) for more info.
 ```gdscript
 extends Node
 
-const MOD_DIR = "AuthorName-ModName/"
+const MYMODNAME_MOD_DIR = "AuthorName-ModName/"
 const MYMODNAME_LOG = "AuthorName-ModName"
 
 var dir = ""
@@ -19,7 +19,7 @@ var trans_dir = ""
 
 func _init(modLoader = ModLoader):
 	ModLoaderUtils.log_info("Init", MYMODNAME_LOG)
-	dir = modLoader.UNPACKED_DIR + MOD_DIR
+	dir = modLoader.UNPACKED_DIR + MYMODNAME_MOD_DIR
 	ext_dir = dir + "extensions/"
 	trans_dir = dir + "translations/"
 
