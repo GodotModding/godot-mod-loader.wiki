@@ -43,8 +43,7 @@ Please consider upvoting this proposal so modding becomes easier for everyone :)
 
 Right-click the game in Steam > Click *Manage* > *Browse Local Files*. This will open the game's folder.
 
-*Note: For macOS, the actual executable is in `/Contents/MacOS` within that folder, but you are still at the right place.  
-Only the override will be placed there, everything else goes right here.*
+*Note: For MacOS, you are also at the right place even though the actual executable is in `/Contents/MacOS` within that folder. The override.cfg will be placed there, everything else (like the mods folder) goes right here.*
 
 **User Data:**
 
