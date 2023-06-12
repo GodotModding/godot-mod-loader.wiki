@@ -118,6 +118,8 @@ func appendNodeInScene(
 
 Create and add a node to a instanced scene.
 
+---
+
 ### `save_scene`
 
 ```gdscript
