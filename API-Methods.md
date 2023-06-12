@@ -7,7 +7,7 @@
 
 Method | Description
 -- | --
-[install_script_extension](#install_script_extensionchild_script_path-string---void) | Extend a vanilla script
+[install_script_extension](#install_script_extension) | Extend a vanilla script
 [uninstall_script_extension](#uninstall_script_extension) |  
 [reload_mods](#reload_mods) |  
 [disable_mods](#disable_mods) |  
@@ -22,7 +22,7 @@ Method | Description
 
 **Method Descriptions**
 
-### `install_script_extension(child_script_path: String) -> void`
+### `install_script_extension`
 ```gdscript
 install_script_extension(child_script_path)
 
@@ -61,7 +61,7 @@ yourmod.zip
 
 ---
 
-### `add_translation(resource_path: String) -> void`
+### `add_translation`
 
 ```gdscript
 add_translation(resource_path)
@@ -92,7 +92,7 @@ MODNAME_COMMA_NOTE,"If your string contains a comma like this, you need to wrap 
 
 ---
 
-### `append_node_in_scene(modified_scene: Node, node_name: String = "", node_parent = null, instance_path: String = "", is_visible: bool = true) -> void`
+### `append_node_in_scene`
 
 ```gdscript
 append_node_in_scene(modified_scene, node_name, node_parent, instance_path, is_visible)
