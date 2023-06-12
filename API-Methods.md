@@ -7,7 +7,7 @@
 
 Method | Description
 -- | --
-[install_script_extension](#install_script_extension) | Extend a vanilla script
+[install_script_extension](#install_script_extensionchild_script_path-string---void) | Extend a vanilla script
 [uninstall_script_extension](#uninstall_script_extension) |  
 [reload_mods](#reload_mods) |  
 [disable_mods](#disable_mods) |  
