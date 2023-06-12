@@ -5,6 +5,7 @@ This page lists any breaking changes that occur with ModLoader releases.
 ### New Classes
 
 Restructured the ModLoader Classes, which required renaming the functions used by modders. To make these changes more visible, deprecation has been implemented. In most cases, you should be prompted with an error message if a function you are using has been renamed.   
+   
 **Most notably:**   
     - **ModLoaderMod** now holds all modding-relevant methods, such as `install_script_extension()`.   
     - **ModLoaderLog** holds all logging methods, such as `error()` and `debug()`, which were previously named `log_error()` and `log_debug()`.   
