@@ -16,7 +16,7 @@ This wiki covers aspects of ModLoader in depth.
 
 ### Game Developer?
 1. [Add ModLoader to your Godot Project](Godot-Project-Setup).
-1. Also feel free to join our discord for any support questions.
+1. Also feel free to join [our discord](https://discord.godotmodding.com/) for any support questions.
 
 ## Extras
 
