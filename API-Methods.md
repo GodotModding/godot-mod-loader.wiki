@@ -61,6 +61,31 @@ yourmod.zip
 
 ---
 
+### `uninstall_script_extension`
+*WIP*
+
+---
+
+### `reload_mods`
+*WIP*
+
+---
+
+### `disable_mods`
+*WIP*
+
+---
+
+### `disable_mod`
+*WIP*
+
+---
+
+### `register_global_classes_from_array`
+*WIP*
+
+---
+
 ### `add_translation`
 
 ```gdscript
@@ -89,6 +114,26 @@ MODNAME_EXAMPLE,This is an example. Use "MODNAME_EXAMPLE" where a translatable s
 MODNAME_COMMA_NOTE,"If your string contains a comma like this, you need to wrap the string in double quotes"
 
 ```
+
+---
+
+### `get_mod_data`
+*WIP*
+
+---
+
+### `get_mod_data`
+*WIP*
+
+---
+
+### `get_unpacked_dir`
+*WIP*
+
+---
+
+### `is_mod_loaded`
+*WIP*
 
 ---
 
