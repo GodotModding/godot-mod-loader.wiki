@@ -8,7 +8,7 @@
 | `-vvv` / `--log-debug`    | Set the log verbosity to debug - log everything. |
 | `-vv` / `--log-info`    | Set the log verbosity to info - log everything except debug logs. |
 | `-v` / `--log-warning`    | Set the log verbosity to warning - only log errors and warnings. |
-| `--log-ignore=namespace-modname`    | Ignores specific mod IDs when logging. Replace `namespace-modname` with the mod ID you want to ignore. |
+| `--log-ignore="namespace0-modname0,namespace1-modname1"`    | Ignores specific mod IDs when logging. Replace `namespace-modname` with the mod ID you want to ignore. |
 
 ### Command line arguments related to the ModLoader setup:
 | Arg | Info |
