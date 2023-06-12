@@ -26,7 +26,7 @@ func install_script_extension(
 
 ```
 
-Add a script that extends a vanilla script. This allows you to overwrite funcs, extend them, and add your own. See [Script Inheritance]() below for more info on usage.
+Add a script that extends a vanilla script. This allows you to overwrite funcs, extend them, and add your own. See [Script Inheritance](#script-inheritance) below for more info on usage.
 
 `child_script_path` is the path to your mod's extender script path, eg `MOD/extensions/singletons/utils.gd`.
 
