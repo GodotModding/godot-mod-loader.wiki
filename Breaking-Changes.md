@@ -1,5 +1,25 @@
 This page lists any breaking changes that occur with ModLoader releases.
 
+## v6.0.0
+
+### New Classes
+
+Restructured the ModLoader Classes, which required renaming the functions used by modders. To make these changes more visible, deprecation has been implemented. In most cases, you should be prompted with an error message if a function you are using has been renamed.   
+**Most notably:**   
+    - **ModLoaderMod** now holds all modding-relevant methods, such as `install_script_extension()`.   
+    - **ModLoaderLog** holds all logging methods, such as `error()` and `debug()`, which were previously named `log_error()` and `log_debug()`.   
+    
+
+### New `ModLoaderStore`
+
+Some mods directly accessed variables and constants on `ModLoader`, for example `mod_data` or `UNPACKED_DIR`.
+This has been moved to the new `ModLoaderStore`. We have introduced new methods in `ModLoaderMod` to access these variables. We recommend not accessing any of the variables in `ModLoaderStore` directly to prevent your mods from breaking in the future.
+
+### Others
+
+- Fixed a bug in the `mod_id` validation where it was possible to create a `mod_id` with fewer than 7 characters.
+- Changed the mod config directory from `res://` to `user://`.
+
 ## [v5.0.1](https://github.com/GodotModding/godot-mod-loader/releases/tag/v5.0.1)
 
 New validation may make existing mods invalid:
