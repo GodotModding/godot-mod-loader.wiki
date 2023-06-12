@@ -81,7 +81,7 @@ In your CSV, strings with commas (`,`) must be escaped by wrapping them in doubl
 
 If *all* of your translatable strings have stopped working, then you have made an error in the path you provided to `add_translation`.
 
-### CSV Example
+**CSV Example**
 
 ```csv
 keys,en
