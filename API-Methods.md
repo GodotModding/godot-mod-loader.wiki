@@ -2,18 +2,18 @@
 
 Method | Description
 -- | --
-install_script_extension | Extend a vanilla script
-uninstall_script_extension |  
-reload_mods |  
-disable_mods |  
-disable_mod |  
-register_global_classes_from_array |  
-add_translation | Import a translation file (eg mod_text.en.translation)
-get_mod_data |  
-get_unpacked_dir |  
-is_mod_loaded |  
-append_node_in_scene | Create and add a node to a instanced scene
-save_scene | Save the scene as a PackedScene, overwriting Godot's cache if needed
+[install_script_extension](#install_script_extension) | Extend a vanilla script
+[uninstall_script_extension](#uninstall_script_extension) |  
+[reload_mods](#reload_mods) |  
+[disable_mods](#disable_mods) |  
+[disable_mod](#disable_mod) |  
+[register_global_classes_from_array](#register_global_classes_from_array) |  
+[add_translation](#add_translation) | Import a translation file (eg mod_text.en.translation)
+[get_mod_data](#get_mod_data) |  
+[get_unpacked_dir](#get_unpacked_dir) |  
+[is_mod_loaded](#is_mod_loaded) |  
+[append_node_in_scene](#append_node_in_scene) | Create and add a node to a instanced scene
+[save_scene](#save_scene) | Save the scene as a PackedScene, overwriting Godot's cache if needed
 
 ### `install_script_extension`
 ```gdscript
