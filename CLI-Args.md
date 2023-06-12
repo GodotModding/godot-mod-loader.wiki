@@ -2,9 +2,8 @@
 
 | Arg | Info |
 | --- | ---- |
-| `--mods-path`    | Override the path to the mod ZIPs dir. Default path is `res://mods` |
-| `--configs-path` | Override the path to the config JSONs dir. Default path is `res://configs` |
-| `--log-dev`      | Enable developer logging. This is more verbose and can be used with the func `dev_log`. |
+| `--mods-path="path/to/mod/zips"`    | Override the path to the mod ZIPs dir. Default path is `res://mods` |
+| `--configs-path="path/to/mod/configs"` | Override the path to the config JSONs dir. Default path is `res://configs` |
 | `--disable-mods`    | Mods are not being loaded. |
 | `-vvv` / `--log-debug`    | Set the log verbosity to debug - log everything. |
 | `-vv` / `--log-info`    | Set the log verbosity to info - log everything except debug logs. |
