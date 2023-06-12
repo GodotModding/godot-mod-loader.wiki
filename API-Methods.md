@@ -1,9 +1,9 @@
 ## ModLoaderMod
 
-### Description
+**Description**
 `ModLoaderMod` provides all the API methods for creating mods.
 
-### Methods
+**Methods**
 
 Method | Description
 -- | --
@@ -20,7 +20,7 @@ Method | Description
 [append_node_in_scene](#append_node_in_scene) | Create and add a node to a instanced scene
 [save_scene](#save_scene) | Save the scene as a PackedScene, overwriting Godot's cache if needed
 
-### Method Descriptions
+**Method Descriptions**
 
 ### `install_script_extension(child_script_path: String) -> void`
 ```gdscript
