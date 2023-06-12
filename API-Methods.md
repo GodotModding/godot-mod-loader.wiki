@@ -1,5 +1,10 @@
 ## ModLoaderMod
 
+### Description
+`ModLoaderMod` provides all the API methods for creating mods.
+
+### Methods
+
 Method | Description
 -- | --
 [install_script_extension](#install_script_extension) | Extend a vanilla script
@@ -15,7 +20,9 @@ Method | Description
 [append_node_in_scene](#append_node_in_scene) | Create and add a node to a instanced scene
 [save_scene](#save_scene) | Save the scene as a PackedScene, overwriting Godot's cache if needed
 
-### `install_script_extension`
+### Method Descriptions
+
+### `install_script_extension(child_script_path: String) -> void`
 ```gdscript
 install_script_extension(child_script_path)
 
@@ -52,7 +59,9 @@ yourmod.zip
 
 ```
 
-### `add_translation`
+---
+
+### `add_translation(resource_path: String) -> void`
 
 ```gdscript
 add_translation(resource_path)
@@ -81,7 +90,9 @@ MODNAME_COMMA_NOTE,"If your string contains a comma like this, you need to wrap 
 
 ```
 
-### `append_node_in_scene`
+---
+
+### `append_node_in_scene(modified_scene: Node, node_name: String = "", node_parent = null, instance_path: String = "", is_visible: bool = true) -> void`
 
 ```gdscript
 append_node_in_scene(modified_scene, node_name, node_parent, instance_path, is_visible)
