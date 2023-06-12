@@ -1,6 +1,7 @@
 ## ModLoaderMod
 
-**Description**
+**Description**   
+   
 `ModLoaderMod` provides all the API methods for creating mods.
 
 **Methods**
