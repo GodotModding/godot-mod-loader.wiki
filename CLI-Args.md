@@ -5,6 +5,11 @@
 | `--mods-path`    | Override the path to the mod ZIPs dir. Default path is `res://mods` |
 | `--configs-path` | Override the path to the config JSONs dir. Default path is `res://configs` |
 | `--log-dev`      | Enable developer logging. This is more verbose and can be used with the func `dev_log`. |
+| `--disable-mods`    | Mods are not being loaded. |
+| `-vvv` / `--log-debug`    | Set the log verbosity to debug - log everything. |
+| `-vv` / `--log-info`    | Set the log verbosity to info - log everything except debug logs. |
+| `-v` / `--log-warning`    | Set the log verbosity to warning - only log errors and warnings. |
+| `--log-ignore=namespace-modname`    | Ignores specific mod IDs when logging. Replace `namespace-modname` with the mod ID you want to ignore. |
 
 ### Command line arguments related to the ModLoader setup:
 | Arg | Info |
