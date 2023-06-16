@@ -1,8 +1,8 @@
 * [Home](Home)
 * Getting Started
     * [ModLoader Setup](Mod-Loader-Setup)
-    * [Mod Structure](Getting-Started#mod-structure)
-    * [Godot Project Setup](Mod-Structure)
+    * [Mod Structure](Mod-Structure)
+    * [Godot Project Setup](Godot-Project-Setup)
 * Guides
     * [Advanced Modding Techniques](Advanced)
     * [Overwriting Game Resources](Overwriting-Game-Resources)
@@ -14,7 +14,7 @@
     * [ModLoaderMod](modloadermod)
     * [ModLoaderUserProfile](modloaderuserprofile)
 * Reference
-    * [Config JSON](Reference#config-json)
-    * [CLI Args](Reference#cli-args)
+    * [Config JSON](config-json)
+    * [CLI Args](cli-args)
     * [Breaking Changes](Breaking-Changes)
 * [Upcoming Features](Upcoming-Features)
