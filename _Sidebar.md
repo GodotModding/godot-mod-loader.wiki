@@ -1,19 +1,19 @@
 * [Home](Home)
-* [Getting Started](Home#getting-started)
+* Getting Started
     * [ModLoader Setup](Mod-Loader-Setup)
     * [Mod Structure](Getting-Started#mod-structure)
     * [Godot Project Setup](Mod-Structure)
-* [Guides](Guides)
+* Guides
     * [Advanced Modding Techniques](Advanced)
     * [Overwriting Game Resources](Overwriting-Game-Resources)
     * [Logging Best Practices](Logging)
-* [ModLoader API](ModLoader-API)
+* ModLoader API
     * [ModLoaderConfig](modloaderconfig)
     * [ModLoaderDeprecated](modloaderdeprecated)
     * [ModLoaderLog](modloaderlog)
     * [ModLoaderMod](modloadermod)
     * [ModLoaderUserProfile](modloaderuserprofile)
-* [Reference](Reference)
+* Reference
     * [Config JSON](Reference#config-json)
     * [CLI Args](Reference#cli-args)
     * [Breaking Changes](Breaking-Changes)
