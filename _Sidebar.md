@@ -1,5 +1,5 @@
 * [Home](Home)
-* Getting Started
+* [Getting Started](Home#getting-started)
     * [ModLoader Setup](Mod-Loader-Setup)
     * [Mod Structure](Mod-Structure)
     * [Godot Project Setup](Godot-Project-Setup)
