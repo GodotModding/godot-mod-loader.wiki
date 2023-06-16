@@ -1,0 +1,4 @@
+- [ModLoaderConfig](https://github.com/GodotModding/godot-mod-loader/wiki/ModLoaderConfig)
+- [ModLoaderDeprecated](https://github.com/GodotModding/godot-mod-loader/wiki/ModLoaderDeprecated)
+- [ModLoaderLog](https://github.com/GodotModding/godot-mod-loader/wiki/ModLoaderLog)
+- [ModLoaderMod](https://github.com/GodotModding/godot-mod-loader/wiki/ModLoaderMod)
