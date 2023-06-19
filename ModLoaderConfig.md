@@ -8,6 +8,24 @@
 
 This Class provides functionality for working with per-mod Configurations.
 
+## Methods Overview
+
+| Method | Description |
+| ------ | ----------- |
+| [`create_config`](#create_config-static)               | Creates a new configuration for a mod. |
+| [`update_config`](#update_config-static)               | Updates an existing ModConfig object with new data and save the config file. |
+| [`delete_config`](#delete_config-static)               | Deletes a ModConfig object and performs cleanup operations. |
+| [`set_current_config`](#set_current_config-static)     | Sets the current configuration of a mod to the specified configuration. |
+| [`get_config_schema`](#get_config_schema-static)       | Returns the schema for the specified mod id. If no configuration file exists for the mod, an empty dictionary is returned. |
+| [`get_schema_for_prop`](#get_schema_for_prop-static)   | Retrieves the schema for a specific property key. |
+| [`get_mods_with_config`](#get_mods_with_config-static) | Retrieves an Array of mods that have configuration files. |
+| [`get_configs`](#get_configs-static)                   | Retrieves the configurations dictionary for a given mod ID. |
+| [`get_config`](#get_config-static)                     | Retrieves the configuration for a specific mod and configuration name. Returns the configuration as a ModConfig object or null if not found. |
+| [`get_default_config`](#get_default_config-static)     | Retrieves the default configuration for a specified mod ID. |
+| [`get_current_config`](#get_current_config-static)     | Retrieves the currently active configuration for a specific mod |
+| [`get_current_config_name`](#get_current_config_name-static) | Retrieves the name of the current configuration for a specific mod Returns an empty string if no configuration exists for the mod or the user profile has not been loaded |
+
+
 ## Constants Descriptions
 
 ### DEFAULT\_CONFIG\_NAME
