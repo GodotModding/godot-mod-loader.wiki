@@ -2,6 +2,7 @@
 * [Getting Started](Home#getting-started)
     * [Add ModLoader to your Godot Project](Godot-Project-Setup)
     * [Mod Structure](Mod-Structure)
+    * [Mod Files](Mod-Files)
     * [ModLoader Setup](Mod-Loader-Setup)
 * Guides
     * [Advanced Modding Techniques](Advanced)
