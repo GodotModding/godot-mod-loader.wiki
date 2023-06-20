@@ -7,7 +7,7 @@
     * [Advanced Modding Techniques](Advanced)
     * [Overwriting Game Resources](Overwriting-Game-Resources)
     * [Logging Best Practices](Logging)
-* ModLoader API
+* [ModLoader API](ModLoader-API)
     * [ModLoaderConfig](modloaderconfig)
     * [ModLoaderDeprecated](modloaderdeprecated)
     * [ModLoaderLog](modloaderlog)
