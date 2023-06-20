@@ -18,3 +18,4 @@
     * [CLI Args](cli-args)
 * [Upcoming Features](Upcoming-Features)
 * [Breaking Changes](Breaking-Changes)
+* [Known-Issues](Known-Issues)
