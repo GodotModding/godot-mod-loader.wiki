@@ -2,7 +2,7 @@
 * [Getting Started](Home#getting-started)
     * [ModLoader Setup](Mod-Loader-Setup)
     * [Mod Structure](Mod-Structure)
-    * [Godot Project Setup](Godot-Project-Setup)
+    * [Add ModLoader to your Godot Project](Godot-Project-Setup)
 * Guides
     * [Advanced Modding Techniques](Advanced)
     * [Overwriting Game Resources](Overwriting-Game-Resources)
