@@ -1,6 +1,6 @@
 This page lists any breaking changes that occur with ModLoader releases.
 
-## v6.0.0
+## [v6.0.0](https://github.com/GodotModding/godot-mod-loader/releases/tag/v6.0.0)
 
 ### New Classes
 
