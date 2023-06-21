@@ -1,4 +1,5 @@
-- [ModLoaderConfig](https://github.com/GodotModding/godot-mod-loader/wiki/ModLoaderConfig)
-- [ModLoaderDeprecated](https://github.com/GodotModding/godot-mod-loader/wiki/ModLoaderDeprecated)
-- [ModLoaderLog](https://github.com/GodotModding/godot-mod-loader/wiki/ModLoaderLog)
-- [ModLoaderMod](https://github.com/GodotModding/godot-mod-loader/wiki/ModLoaderMod)
+- [ModLoaderConfig](https://github.com/GodotModding/godot-mod-loader/wiki/ModLoaderConfig) - Provides functionality for working with per-mod Configurations.
+- [ModLoaderDeprecated](https://github.com/GodotModding/godot-mod-loader/wiki/ModLoaderDeprecated) - Methods for deprecating funcs. Can be used by mods with public APIs.
+- [ModLoaderLog](https://github.com/GodotModding/godot-mod-loader/wiki/ModLoaderLog) - Methods for logging, retrieving logged data, and internal methods for working with log files.
+- [ModLoaderMod](modloadermod) - Helper functions to build mods. **These are the main methods your mods will use.**
+- [ModLoaderUserProfile](modloaderuserprofile) - Methods for working with user profiles.
