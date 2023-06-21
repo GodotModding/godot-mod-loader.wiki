@@ -4,12 +4,6 @@
     * [Mod Structure](Mod-Structure)
     * [Mod Files](Mod-Files)
     * [ModLoader Setup](Mod-Loader-Setup)
-* Guides
-    * [Decompiling Games](Decompiling-Games)
-    * [GodotSteam](GodotSteam)
-    * [Advanced Modding Techniques](Advanced)
-    * [Overwriting Game Resources](Overwriting-Game-Resources)
-    * [Logging Best Practices](Logging)
 * [ModLoader API](ModLoader-API)
     * [ModLoaderConfig](modloaderconfig)
     * [ModLoaderDeprecated](modloaderdeprecated)
@@ -19,6 +13,12 @@
 * Reference
     * [Config JSON](config-json)
     * [CLI Args](cli-args)
+* Guides
+    * [Decompiling Games](Decompiling-Games)
+    * [GodotSteam](GodotSteam)
+    * [Advanced Modding Techniques](Advanced)
+    * [Overwriting Game Resources](Overwriting-Game-Resources)
+    * [Logging Best Practices](Logging)
 * Versions & Releases
     * [Upcoming Features](Upcoming-Features)
     * [Breaking Changes](Breaking-Changes)
