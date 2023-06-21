@@ -1,4 +1,4 @@
-If you don't have your project set up yet, see [Decompiling Games](#decompiling-games) and [GodotSteam](#godotsteam) below.
+If you don't have your project set up yet, see [Decompiling Games](decompiling-games) and [GodotSteam](godotsteam).
 
 ## Install ModLoader
 
