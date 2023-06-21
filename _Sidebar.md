@@ -5,6 +5,8 @@
     * [Mod Files](Mod-Files)
     * [ModLoader Setup](Mod-Loader-Setup)
 * Guides
+    * [Decompiling Games](Decompiling-Games)
+    * [GodotSteam](GodotSteam)
     * [Advanced Modding Techniques](Advanced)
     * [Overwriting Game Resources](Overwriting-Game-Resources)
     * [Logging Best Practices](Logging)
@@ -17,9 +19,6 @@
 * Reference
     * [Config JSON](config-json)
     * [CLI Args](cli-args)
-* Guides & Extras
-    * [Decompiling Games](Decompiling-Games)
-    * [GodotSteam](GodotSteam)
 * [Upcoming Features](Upcoming-Features)
 * [Breaking Changes](Breaking-Changes)
 * [Known-Issues](Known-Issues)
