@@ -24,7 +24,7 @@ Mod ZIPs should have the structure shown below. The structure matches the struct
 
 Mod users will add their ZIPs to a folder named *mods* in the root.
 
-The name of the ZIP is arbitrary. This gives you freedom to, for example, append it with a version string, eg. `AuthorName-ModName-v1.1.2.zip`.
+ZIP names **must** follow the convention of `namespace-modname-version.zip` e.g. `GodotModding-CoolMod-1.2.3.zip`.
 
 ```
 yourmod.zip
