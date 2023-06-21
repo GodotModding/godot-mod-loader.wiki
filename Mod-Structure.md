@@ -37,7 +37,7 @@ yourmod.zip
 
 ### ZIPs in the Editor
 
-Godot has a bug that, in short, means you can't use both unpacked mods (in *res://mods-unpacked*) and zipped mods (in *res://mods*). If you need to use a mod as a dependency, please unzip it and add it to your project.
+Godot has a bug that, in short, means you can't use both unpacked mods (in *res://mods-unpacked*) and zipped mods (in *res://mods*) in the Editor. If you need to use a mod as a dependency, please unzip it and add it to your project.
 
 You can still use mod ZIPs in the editor, eg. if you want to test your zipped mod. They will load as expected, but nothing from *res://mods-unpacked* will be loaded either.
 
