@@ -19,6 +19,7 @@
 * Reference
     * [Config JSON](config-json)
     * [CLI Args](cli-args)
-* [Upcoming Features](Upcoming-Features)
-* [Breaking Changes](Breaking-Changes)
-* [Known-Issues](Known-Issues)
+* Versions & Releases
+    * [Upcoming Features](Upcoming-Features)
+    * [Breaking Changes](Breaking-Changes)
+    * [Known-Issues](Known-Issues)
