@@ -1,6 +1,6 @@
 Logging is a native Godot feature. Logs are displayed in the editor's console, and saved to the *godot.log* file.
 
-To log data to Godot's log, use `ModLoaderUtils.{method}`. See [API Methods](api-methods) for more info.
+To log data to Godot's log, use `ModLoaderLog.{method}`. See [ModLoaderLog](ModLoaderLog) for a list of available methods.
 
 ## Log Files
 
