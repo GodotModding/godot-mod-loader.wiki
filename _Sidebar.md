@@ -17,6 +17,9 @@
 * Reference
     * [Config JSON](config-json)
     * [CLI Args](cli-args)
+* Guides & Extras
+    * [Decompiling Games](Decompiling-Games)
+    * [GodotSteam](GodotSteam)
 * [Upcoming Features](Upcoming-Features)
 * [Breaking Changes](Breaking-Changes)
 * [Known-Issues](Known-Issues)
