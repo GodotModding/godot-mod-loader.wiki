@@ -18,26 +18,10 @@ To install ModLoader into your project:
 
 *Shown above: Adding ModLoader to the autoload settings for the game Brotato*
 
-## Decompiling Games
+## Related Pages
 
-Use [GDRETools](https://github.com/bruvzg/gdsdecomp) to decompile a game. This will give you the full project file.
-
-- Open GDRETools and click *RE Tools* > *Recover Project*. Specify the PCK location, then the export location.
-- If your PCK is embedded in the EXE, you can use [GodotPCKExplorer](https://github.com/DmitriySalnikov/GodotPCKExplorer) to extract it first, but GDRE is able to handle that for a full decompilation as well.
-
-To edit the project in Godot, you'll need to use the same Godot version the game was originally built in. GDRETools will tell you the version after decompiling. 
-
-To get started, launch the Godot editor and import the project.
-
-> 🚨 **Important**: Do not share any of the game's assets or source code, unless you have explicit permission from the developer to do so. This includes creating a public repo containing the code/assets. Please be respectful to developers.
-
-## GodotSteam
-
-The standard version of Godot doesn't have native support for the Steam SDK. This means that, if the game you're editing has Steam support, it probably won't run. To solve this, use a modified version of the Godot editor called [GodotSteam](https://github.com/Gramps/GodotSteam).
-
-You'll want to get the [GodotSteam release](https://github.com/Gramps/GodotSteam/releases) version that matches your game's version (eg. Godot 3.5 is [here](https://github.com/Gramps/GodotSteam/releases/tag/g35-s155-gs3174)). Also note that GodotSteam comes as a GDNative plugin version, but you want the full pre-compiled editor.
-
-Make sure you read GodotSteam's [docs on exporting](https://gramps.github.io/GodotSteam/tutorials-exporting-shipping.html), because there are some limitations and caveats -- eg. you need to set up your export templates manually, and can't use the "Export with Debug" option.
+- [Decompiling Games](https://github.com/GodotModding/godot-mod-loader/wiki/Decompiling-Games) - Instructions for decompiling a game, for editing in Godot.
+- [GodotSteam](https://github.com/GodotModding/godot-mod-loader/wiki/GodotSteam) - Most games **_require_** you to use GodotSteam, instead of vanilla Godot.
 
 <br>
 
