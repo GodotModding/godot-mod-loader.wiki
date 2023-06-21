@@ -3,8 +3,10 @@ This wiki covers aspects of ModLoader in depth.
 ## Getting Started
 
 ### Mod Developer?
+
+1. [Decompile the Game](Decompiling-Games)
+1. [Install GodotSteam](GodotSteam) *(mandatory if the game has Steam support)*
 1. [Set up](Godot-Project-Setup) your Godot project for modding
-    1. [Decompiling a Game](Godot-Project-Setup#decompiling-games)
 1. Create your [Mod Structure](Mod-Structure)
 1. Create your [Mod Files](Mod-Files)
 1. Use the [API Methods](API-Methods)
@@ -18,10 +20,15 @@ This wiki covers aspects of ModLoader in depth.
 1. [Add ModLoader to your Godot Project](Godot-Project-Setup).
 1. Also feel free to join [our discord](https://discord.godotmodding.com/) for any support questions.
 
-## Extras
+## Reference
 
 - [Config JSON](config-json)
 - [Advanced](advanced)
+
+## Guides & Extras
+
+- [Decompiling Games](Decompiling-Games)
+- [GodotSteam](GodotSteam)
 
 ## Versions & Releases
 
