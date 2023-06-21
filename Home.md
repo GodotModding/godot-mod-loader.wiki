@@ -25,10 +25,13 @@ This wiki covers aspects of ModLoader in depth.
 - [Config JSON](config-json)
 - [Advanced](advanced)
 
-## Guides & Extras
+## Guides
 
 - [Decompiling Games](Decompiling-Games)
 - [GodotSteam](GodotSteam)
+- [Advanced Modding Techniques](Advanced)
+- [Overwriting Game Resources](Overwriting-Game-Resources)
+- [Logging Best Practices](Logging)
 
 ## Versions & Releases
 
