@@ -16,6 +16,12 @@ Restructured the ModLoader Classes, which required renaming the functions used b
 Some mods directly accessed variables and constants on `ModLoader`, for example `mod_data` or `UNPACKED_DIR`.
 This has been moved to the new `ModLoaderStore`. We have introduced new methods in `ModLoaderMod` to access these variables. We recommend not accessing any of the variables in `ModLoaderStore` directly to prevent your mods from breaking in the future.
 
+### New Config System
+
+- The config_defaults field in manifest.json has been removed. It is no longer used for specifying default configuration values.
+- A new field called config_schema has been introduced in manifest.json. This field allows you to specify a JSONSchema for your Mod Configuration. JSONSchema provides a way to define the structure and validation rules for your configuration.
+- **It's important to note that there is currently no fallback mechanism for migrating old configurations to the new system. You will need to update your mod to adapt to the new configuration structure.**
+
 ### Others
 
 - Fixed a bug in the `mod_id` validation where it was possible to create a `mod_id` with fewer than 7 characters.
