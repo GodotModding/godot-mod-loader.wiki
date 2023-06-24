@@ -1,3 +1,14 @@
+# 🚨 The Config System has undergone significant changes in [version 6.0.0](https://github.com/GodotModding/godot-mod-loader/releases/tag/v6.0.0), and as a result, the current documentation is outdated. 🚨
+
+Please refer to the [Class Reference](https://github.com/GodotModding/godot-mod-loader/wiki/modloaderconfig) while we work on updating the documentation.
+
+- Example of the new `config_schema` in `manifest.json`: [Manifest Example](https://github.com/GodotModding/GodotModding-UserProfileUI/blob/e59505e1e7ef9b54873ab4d455d4bfe9f4f4b09a/root/mods-unpacked/GodotModding-UserProfile/manifest.json#L21-L74)
+- Example Mod Config Editor UI: [Example Mod Repo](https://github.com/GodotModding/GodotModding-ModConfigEditor)
+
+---
+
+*[v5.0.1](https://github.com/GodotModding/godot-mod-loader/releases/tag/v5.0.1) Docs* ⤵
+
 ModLoader supports config files in the JSON format. 
 
 Custom configs can be added by users, to a folder named *configs* (`res://configs`, ie. a folder named `configs` in the game's root directory, where the EXE is).
