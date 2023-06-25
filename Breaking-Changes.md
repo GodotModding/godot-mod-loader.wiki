@@ -27,6 +27,35 @@ This has been moved to the new `ModLoaderStore`. We have introduced new methods 
 - Fixed a bug in the `mod_id` validation where it was possible to create a `mod_id` with fewer than 7 characters.
 - Changed the mod config directory from `res://` to `user://`.
 
+### Deprecated
+
+Here's a list of everything that was deprecated. You can use a search & replace to update the old methods in your mod.
+
+#### Setup
+
+| Old (Search) | New (Replace) |
+| ------------ | ------------- |
+| `ModLoader.add_translation_from_resource`      | `ModLoaderMod.add_translation` |
+| `ModLoader.append_node_in_scene`               | `ModLoaderMod.append_node_in_scene` |
+| `ModLoader.get_mod_config`                     | `ModLoaderConfig.get_config` |
+| `ModLoader.install_script_extension`           | `ModLoaderMod.install_script_extension` |
+| `ModLoader.mod_data`                           | `ModLoaderMod.get_mod_data_all()` |
+| `ModLoader.register_global_classes_from_array` | `ModLoaderMod.register_global_classes_from_array` |
+| `ModLoader.save_scene`                         | `ModLoaderMod.save_scene` |
+| `ModLoader.UNPACKED_DIR`                       | `ModLoaderMod.get_unpacked_dir()` |
+
+#### Logging
+
+| Old (Search) | New (Replace) |
+| ------------ | ------------- |
+| `ModLoaderUtils.log_debug_json_print`          | `ModLoaderLog.debug_json_print` |
+| `ModLoaderUtils.log_debug`                     | `ModLoaderLog.debug` |
+| `ModLoaderUtils.log_error`                     | `ModLoaderLog.error` |
+| `ModLoaderUtils.log_fatal`                     | `ModLoaderLog.fatal` |
+| `ModLoaderUtils.log_info`                      | `ModLoaderLog.info` |
+| `ModLoaderUtils.log_success`                   | `ModLoaderLog.success` |
+| `ModLoaderUtils.log_warning`                   | `ModLoaderLog.warning` |
+
 ## [v5.0.1](https://github.com/GodotModding/godot-mod-loader/releases/tag/v5.0.1)
 
 New validation may make existing mods invalid:
