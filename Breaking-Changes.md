@@ -2,14 +2,22 @@ This page lists any breaking changes that occur with ModLoader releases.
 
 ## [v6.0.0](https://github.com/GodotModding/godot-mod-loader/releases/tag/v6.0.0)
 
+### Deprecation Messages
+
+As outlined in the [v6 release notes](https://github.com/GodotModding/godot-mod-loader/releases/tag/v6.0.0), ModLoader v6 has refactored its entire codebase. This meant we needed to deprecate certain methods and classes, but we've *also* added new deprecation methods to ensure these changes won't break active mods.
+
+See the **Deprecated** section below for the full list of changes. If you try to use an old method, you'll get an error in the editor until it's fixed. The error notice will tell you exactly what needs to change.
+
 ### New Classes
 
-Restructured the ModLoader Classes, which required renaming the functions used by modders. To make these changes more visible, deprecation has been implemented. In most cases, you should be prompted with an error message if a function you are using has been renamed.   
-   
-**Most notably:**   
-    - **ModLoaderMod** now holds all modding-relevant methods, such as `install_script_extension()`.   
-    - **ModLoaderLog** holds all logging methods, such as `error()` and `debug()`, which were previously named `log_error()` and `log_debug()`.   
-    
+There are several new classes in the `api` directory, which is where all the publicly accessible methods are. The main classes you'll use are:
+
+- `ModLoaderMod` - Everything related to mod setup, such as `install_script_extension()`.   
+- `ModLoaderLog` - All logging methods.
+
+These replace using `ModLoader.*` and `ModLaoderUtils.*` (see [Deprecated](#deprecated) below).
+
+
 
 ### New `ModLoaderStore`
 
