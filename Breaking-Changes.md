@@ -4,31 +4,34 @@ This page lists any breaking changes that occur with ModLoader releases.
 
 ### Deprecation Messages
 
-As outlined in the [v6 release notes](https://github.com/GodotModding/godot-mod-loader/releases/tag/v6.0.0), ModLoader v6 has refactored its entire codebase. This meant we needed to deprecate certain methods and classes, but we've *also* added new deprecation methods to ensure these changes won't break active mods.
+As outlined in the [v6 release notes](https://github.com/GodotModding/godot-mod-loader/releases/tag/v6.0.0), ModLoader v6 has refactored its entire codebase. This meant we needed to deprecate certain methods and classes, but we've *also* added new deprecation methods to ensure these changes won't break active mods. 
 
-See the **Deprecated** section below for the full list of changes. If you try to use an old method, you'll get an error in the editor until it's fixed. The error notice will tell you exactly what needs to change.
+If you try to use an old method, you'll get an error in the editor until it's fixed. The error message will tell you exactly what needs to change. 
 
-### New Classes
+See the [Deprecated](#deprecated) section below for the full list of changes.
+
+### Public Classes (API)
 
 There are several new classes in the `api` directory, which is where all the publicly accessible methods are. The main classes you'll use are:
 
 - `ModLoaderMod` - Everything related to mod setup, such as `install_script_extension()`.   
 - `ModLoaderLog` - All logging methods.
 
-These replace using `ModLoader.*` and `ModLaoderUtils.*` (see [Deprecated](#deprecated) below).
+These replace using `ModLoader.*` and `ModLoaderUtils.*` (see [Deprecated](#deprecated) below).
 
 
+### Internal Classes
 
-### New `ModLoaderStore`
+Some mods directly accessed variables and constants on `ModLoader`, for example `mod_data` or `UNPACKED_DIR`. Data such as this is now considered internal, and should not be accessed directly (this includes any method/variable from the `ModLoader` or `ModLoaderStore` classes). Instead, we have introduced new methods in `ModLoaderMod` to access these variables, such as `ModLoaderMod.get_mod_data_all()`.
 
-Some mods directly accessed variables and constants on `ModLoader`, for example `mod_data` or `UNPACKED_DIR`.
-This has been moved to the new `ModLoaderStore`. We have introduced new methods in `ModLoaderMod` to access these variables. We recommend not accessing any of the variables in `ModLoaderStore` directly to prevent your mods from breaking in the future.
+Other internal classes and methods have been prefixed with an underscore (`_`). Please do not use these. They are not considered public, so they might change at any point in the future. If there's some internal data you'd like to access, please raise an issue if you can, and we'll look into it.
 
-### New Config System
+### Configs
 
-- The config_defaults field in manifest.json has been removed. It is no longer used for specifying default configuration values.
-- A new field called config_schema has been introduced in manifest.json. This field allows you to specify a JSONSchema for your Mod Configuration. JSONSchema provides a way to define the structure and validation rules for your configuration.
-- **It's important to note that there is currently no fallback mechanism for migrating old configurations to the new system. You will need to update your mod to adapt to the new configuration structure.**
+- The value for `compatible_mod_loader_version` no longer accepts a string. It needs to be passed an array instead.
+- The `config_defaults` field in *manifest.json* has been removed. It is no longer used for specifying default configuration values.
+- A new field called `config_schema` has been introduced in *manifest.json*. This field allows you to specify a JSONSchema for your Mod Configuration. JSONSchema provides a way to define the structure and validation rules for your configuration.
+- **Warning:** There is currently no fallback mechanism for migrating old configurations to the new system. You will need to update your mod to adapt to the new configuration structure.
 
 ### Others
 
