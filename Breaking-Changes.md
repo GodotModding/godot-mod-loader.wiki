@@ -56,6 +56,7 @@ Here's a list of everything that was deprecated. You can use a search & replace 
 | `ModLoader.UNPACKED_DIR`                       | `ModLoaderMod.get_unpacked_dir()` |
 
 #### Logging
+*Note: Running a search & replace from `ModLoaderUtils.log_` to `ModLoaderLog.` will fix all of these at once.*
 
 | Old (Search) | New (Replace) |
 | ------------ | ------------- |
