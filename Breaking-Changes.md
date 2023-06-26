@@ -12,19 +12,16 @@ See the [Deprecated](#deprecated) section below for the full list of changes.
 
 ### Public Classes (API)
 
-There are several new classes in the `api` directory, which is where all the publicly accessible methods are. The main classes you'll use are:
+There are several new classes in the `api` directory, which is where all the publicly accessible methods are. These replace using `ModLoader.*` and `ModLoaderUtils.*` (see [Deprecated](#deprecated) below). The main classes you'll use are:
 
 - `ModLoaderMod` - Everything related to mod setup, such as `install_script_extension()`.   
 - `ModLoaderLog` - All logging methods.
 
-These replace using `ModLoader.*` and `ModLoaderUtils.*` (see [Deprecated](#deprecated) below).
-
-
 ### Internal Classes
 
-Some mods directly accessed variables and constants on `ModLoader`, for example `mod_data` or `UNPACKED_DIR`. Data such as this is now considered internal, and should not be accessed directly (this includes any method/variable from the `ModLoader` or `ModLoaderStore` classes). Instead, we have introduced new methods in `ModLoaderMod` to access these variables, such as `ModLoaderMod.get_mod_data_all()`.
+Some mods directly accessed variables and constants on `ModLoader`, for example `mod_data` or `UNPACKED_DIR`. Data such as this is now considered internal, and should not be accessed directly (this includes any method/variable from the `ModLoader` or `ModLoaderStore` classes). Instead, we have introduced new methods in `ModLoaderMod` to access these variables, such as `ModLoaderMod.get_unpacked_dir()` and `ModLoaderMod.get_mod_data_all()`.
 
-Other internal classes and methods have been prefixed with an underscore (`_`). Please do not use these. They are not considered public, so they might change at any point in the future. If there's some internal data you'd like to access, please raise an issue if you can, and we'll look into it.
+Other internal classes and methods have been prefixed with an underscore (`_`). Please do not use these. They are not considered public, so they might change at any point in the future. If there's some internal data you'd like to access, please raise an [issue](https://github.com/GodotModding/godot-mod-loader/issues) if you can, and we'll look into provided more API access to the data you want.
 
 ### Configs
 
@@ -40,7 +37,7 @@ Other internal classes and methods have been prefixed with an underscore (`_`). 
 
 ### Deprecated
 
-Here's a list of everything that was deprecated. You can use a search & replace to update the old methods in your mod.
+Here's a list of every method and variable that is deprecated in v6. You can use a search & replace to update the old methods in your mod.
 
 #### Setup
 
