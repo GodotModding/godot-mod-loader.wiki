@@ -1,6 +1,6 @@
 ModLoader supports config files in the JSON format.
 
-## JSON Schema / Defaults
+## JSON Schema 
 
 Mod developers can choose to add a [JSON Schema](https://json-schema.org/understanding-json-schema/) to their mod's manifest file using the `extra.godot.config_schema` key.
 
@@ -25,9 +25,51 @@ Mod developers can choose to add a [JSON Schema](https://json-schema.org/underst
 }
 ```
 
+### Defaults
+
 The `default` key in the schema is used to generate the default config.
 
+### Unsupported Keys
+The following keys are part of the [JSON Schema 2020-12 Draft](https://json-schema.org/draft/2020-12/release-notes.html) but are currently not supported by ModLoader:
+
+| Type   | Key           |
+| ------ | ------------- |
+| Array  | contains      |
+| Array  | minContains   |
+| Array  | maxContains   |
+| Array  | uniqueItems   |
+| Object | patternProperties |
+| String | *format |
+
+**Please note that the `format` key has one compatible property called "`color`" which is explained in more detail in the [Additional Keys and Properties](#additional-keys-and-properties) section.*
+
+*If you require any of these validations, please let us know by opening an [issue](https://github.com/GodotModding/godot-mod-loader/issues) or joining [our Discord](https://discord.godotmodding.com).*
+
+### Additional Keys and Properties
+
+The following keys and properties are not part of the JSON Schema Draft but have been added for ease of use in ModLoader:
+
+| Type   | Key    | Property | Description                                               | Example           |
+| ------ | ------ | -------- | --------------------------------------------------------- | ----------------- |
+| String | format | color    | A hexadecimal color string in ARGB format (`ff34f822`), validated with the [is_valid_html_color()](https://docs.godotengine.org/en/3.5/classes/class_string.html#class-string-method-is-valid-html-color) function. | [➡](#color-example)
+
+### Color Example
+
+```JSON
+"color": {
+	"type": "string",
+	"title": "Color Over",
+	"format": "color",
+	"default": "#f7000000"
+}
+```
+
+
+### Learn JSON Schema
+
 For more details on how to write JSON Schemas, we recommend checking out [Understanding JSON Schema](https://json-schema.org/understanding-json-schema/).
+
+## JSON Schema / Defaults
 
 ## Creating configs
 Mod users can choose to create their own configs by preferably using a [Config Editor UI](https://github.com/GodotModding/GodotModding-ModConfigEditor) provided by the game or a mod.
