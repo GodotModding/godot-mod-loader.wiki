@@ -69,8 +69,6 @@ The following keys and properties are not part of the JSON Schema Draft but have
 
 For more details on how to write JSON Schemas, we recommend checking out [Understanding JSON Schema](https://json-schema.org/understanding-json-schema/).
 
-## JSON Schema / Defaults
-
 ## Creating configs
 Mod users can choose to create their own configs by preferably using a [Config Editor UI](https://github.com/GodotModding/GodotModding-ModConfigEditor) provided by the game or a mod.
 If no UI is available, configs can be added by duplicating the default config file and modifying it.
