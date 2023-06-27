@@ -1,54 +1,97 @@
-# 🚨 The Config System has undergone significant changes in [version 6.0.0](https://github.com/GodotModding/godot-mod-loader/releases/tag/v6.0.0), and as a result, the current documentation is outdated. 🚨
+ModLoader supports config files in the JSON format.
 
-Please refer to the [Class Reference](https://github.com/GodotModding/godot-mod-loader/wiki/modloaderconfig) while we work on updating the documentation.
+## JSON Schema / Defaults
 
-- Example of the new `config_schema` in `manifest.json`: [Manifest Example](https://github.com/GodotModding/GodotModding-UserProfileUI/blob/e59505e1e7ef9b54873ab4d455d4bfe9f4f4b09a/root/mods-unpacked/GodotModding-UserProfile/manifest.json#L21-L74)
-- Example Mod Config Editor UI: [Example Mod Repo](https://github.com/GodotModding/GodotModding-ModConfigEditor)
-
----
-
-*[v5.0.1](https://github.com/GodotModding/godot-mod-loader/releases/tag/v5.0.1) Docs* ⤵
-
-ModLoader supports config files in the JSON format. 
-
-Custom configs can be added by users, to a folder named *configs* (`res://configs`, ie. a folder named `configs` in the game's root directory, where the EXE is).
-
-They are named by the mod ID (eg. `AuthorName-ModName.json`).
-
-See [get_mod_config](API-Methods#get_mod_config) in [API Methods](API-Methods) for usage in the code.
-
-## Defaults
-
-Mod developers can include default settings in a mod's *manifest.json* file, via `extra.godot.config_defaults`.
-
-If a mod uses `get_mod_config` when no custom JSON file exists, that mod's default settings will be used instead (returned as `data`). This works whether you're using `key` or not.
+Mod developers can choose to add a [JSON Schema](https://json-schema.org/understanding-json-schema/) to their mod's manifest file using the `extra.godot.config_schema` key.
 
 ```json
 {
 	"extra": {
 		"godot": {
-			"config_defaults": {
-				"foo": "bar"
+			"config_schema": {
+				"title": "Config",
+				"description": "Config for this Mod",
+				"type": "object",
+				"properties": {
+					"example_text": {
+						"title": "Example text:",
+						"type": "string",
+						"default": "Some example string"
+					}
+				}
 			}
 		}
 	}
 }
 ```
 
-## Special Options
+The `default` key in the schema is used to generate the default config.
 
-A user's custom config file can use these special settings, in addition to a mod's own settings.
+For more details on how to write JSON Schemas, we recommend checking out [Understanding JSON Schema](https://json-schema.org/understanding-json-schema/).
 
-### load_from
+## Creating configs
+Mod users can choose to create their own configs by preferably using a [Config Editor UI](https://github.com/GodotModding/GodotModding-ModConfigEditor) provided by the game or a mod.
+If no UI is available, configs can be added by duplicating the default config file and modifying it.
+*This is less ideal because the config is validated against the schema in the mod's manifest. Creating a valid config "by hand" requires checking the JSON Schema in the mod's manifest file.*
 
-If specified, their config is loaded from the specified file, instead of the file named after the mod ID.
+Mod config files are stored in `user://configs/{mod_id}/{config_name}.json`.
+If a mod has a config, there should always be the `default.json` config file.
 
-The `load_from` JSON file should be in the same directory, and include the file extension, eg:
+## Applying Configs to your mod
 
-```json
-{
-	"load_from": "my-special-config.json"
-}
+You can retrieve the current config for your mod by calling `ModLoaderConfig.get_current_config("your_mod_id")`, which returns a `ModConfig` Resource.
+
+A `ModConfig` resource contains:
+
+| Property   | Description                     |
+| ---------- | ------------------------------- |
+| name       | The config name                  |
+| mod_id     | The mod_id this config belongs to |
+| schema     | The schema for your configs      |
+| **data**   | **The data this config holds**   |
+| save_path  | The path where the JSON file for this config is stored |
+| **is_valid** | **False if any data is invalid** |
+
+For mod developers, the `data` property is the most relevant.
+Depending on how the config selection is implemented, you might want to check if the config is valid using `is_valid`.
+
+With all this in mind, you can add something like the following code to your `mod_main.gd` `ready()` function:
+
+*mod_main.gd*
+```gdscript
+_ready(): 
+	# Get the current config
+	var config = ModLoaderConfig.get_current_config("your_mod_id")
+
+	# Connect to current_config_changed signal
+	ModLoader.connect("current_config_changed", self, "_on_current_config_changed")
+
+	# Apply configs
+	apply_config(config)
+
+
+func apply_config(config: ModConfig) -> void:
+	# Code to apply the config
+	# In this example, an 'apply_config' function is called in a different scene
+	different_scene.call_deferred("apply_config", config)
+
+
+func _on_current_config_changed(config: ModConfig) -> void:
+	# Check if the config of your mod has changed!
+	if config.mod_id == "your_mod_id":
+		apply_config(config)
 ```
 
-This allows users to multiple config files for a single mod and switch between them quickly. This settings is ignord if the filename matches the mod ID, or is empty.
+*different_scene.gd*
+```gdscript
+func apply_config(config: ModConfig) -> void:
+	label_select_profile.text = config.data.select_profile_text
+
+	var material_settings: Dictionary = config.data.material_settings
+	
+	material.set_shader_param("animate", material_settings.animate)
+	material.set_shader_param("square_scale", material_settings.square_scale)
+	material.set_shader_param("blur_amount", material_settings.blur_amount)
+	material.set_shader_param("mix_amount", material_settings.mix_amount)
+	material.set_shader_param("color_over", Color(material_settings.color))
+```
