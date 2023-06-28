@@ -1,5 +1,10 @@
 This page lists any breaking changes that occur with ModLoader releases.
 
+## [v6.0.1](https://github.com/GodotModding/godot-mod-loader/releases/tag/v6.0.0)
+
+**Mods are now always unpacked and loaded into `ModLoaderStore.mod_data`.** This change can potentially break mod lists that rely on having only loaded mods in `mod_data`. Consequently, these mod lists may display mods that are currently not loaded. To address this issue, authors of mod lists need to adapt their code to check the new `is_active` flag.
+
+
 ## [v6.0.0](https://github.com/GodotModding/godot-mod-loader/releases/tag/v6.0.0)
 
 ### Deprecation Messages
