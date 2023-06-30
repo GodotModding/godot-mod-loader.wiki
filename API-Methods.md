@@ -1,3 +1,7 @@
+## 🚨 This documentation is outdated. Please go here: [ModLoader-API](ModLoader-API)
+
+---
+
 ## ModLoaderMod
 
 **Description**   
