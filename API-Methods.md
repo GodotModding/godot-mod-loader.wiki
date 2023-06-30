@@ -1,6 +1,6 @@
 ## 🚨 This documentation is outdated. Please go here: [ModLoader-API](ModLoader-API)
 
----
+## ---
 
 ## ModLoaderMod
 
@@ -13,15 +13,7 @@
 Method | Description
 -- | --
 [install_script_extension](#install_script_extension) | Extend a vanilla script
-[uninstall_script_extension](#uninstall_script_extension) |  
-[reload_mods](#reload_mods) |  
-[disable_mods](#disable_mods) |  
-[disable_mod](#disable_mod) |  
-[register_global_classes_from_array](#register_global_classes_from_array) |  
 [add_translation](#add_translation) | Import a translation file (eg mod_text.en.translation)
-[get_mod_data](#get_mod_data) |  
-[get_unpacked_dir](#get_unpacked_dir) |  
-[is_mod_loaded](#is_mod_loaded) |  
 [append_node_in_scene](#append_node_in_scene) | Create and add a node to a instanced scene
 [save_scene](#save_scene) | Save the scene as a PackedScene, overwriting Godot's cache if needed
 
@@ -64,32 +56,6 @@ yourmod.zip
 
 ```
 
----
-
-### `uninstall_script_extension`
-*WIP*
-
----
-
-### `reload_mods`
-*WIP*
-
----
-
-### `disable_mods`
-*WIP*
-
----
-
-### `disable_mod`
-*WIP*
-
----
-
-### `register_global_classes_from_array`
-*WIP*
-
----
 
 ### `add_translation`
 
@@ -100,7 +66,6 @@ func add_translation(
 	# res:// path to the .translation file.
 	resource_path: String
 )
-
 ```
 
 Add a translation file, eg "mytranslation.en.translation".
@@ -117,30 +82,8 @@ If *all* of your translatable strings have stopped working, then you have made a
 keys,en
 MODNAME_EXAMPLE,This is an example. Use "MODNAME_EXAMPLE" where a translatable string is accepted and this text will be shown instead
 MODNAME_COMMA_NOTE,"If your string contains a comma like this, you need to wrap the string in double quotes"
-
 ```
 
----
-
-### `get_mod_data`
-*WIP*
-
----
-
-### `get_mod_data`
-*WIP*
-
----
-
-### `get_unpacked_dir`
-*WIP*
-
----
-
-### `is_mod_loaded`
-*WIP*
-
----
 
 ### `append_node_in_scene`
 
@@ -163,7 +106,6 @@ func appendNodeInScene(
 	# node visibility state
 	is_visible:bool = true
 )
-
 ```
 
 Create and add a node to a instanced scene.
@@ -182,7 +124,6 @@ func saveScene(
 	# path to the PackedScene
 	scene_path:String
 )
-
 ```
 
 Save the scene as a PackedScene, overwriting Godot's cache if needed.
@@ -214,7 +155,6 @@ func load_game_file(path:String = SAVE_PATH)->void:
 
 	# Note that if the vanilla script returned something, we would do this instead:
 	#return .load_game_file(modded_path)
-
 ```
 
 To install it, call `modLoader.install_script_extension` from your mod's `mod_main.gd`, in `_init`:
@@ -224,7 +164,6 @@ extends Node
 
 func _init(modLoader = ModLoader):
 	modLoader.install_script_extension('res://mods-unpacked/Author-ModName/extensions/singletons/progress_data.gd')
-
 ```
 
 ### Inheritance chaining
