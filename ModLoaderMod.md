@@ -8,13 +8,32 @@
 
 This Class provides helper functions to build mods.
 
-## Constants Descriptions
+## Methods Overview
 
-### LOG\_NAME
+| Method | Description |
+| ------ | ----------- |
+| [`install_script_extension`](#install_script_extension-static)                     | Install a script extension that extends a vanilla script. The child_script_path should point to your mod's extender script. |
+| [`uninstall_script_extension`](#uninstall_script_extension-static)                 | Uninstall a script extension. |
+| [`register_global_classes_from_array`](#register_global_classes_from_array-static) | Register an array of classes to the global scope, since Godot only does that in the editor. |
+| [`add_translation`](#add_translation-static)                                       | Add a translation file. |
+| [`get_mod_data`](#get_mod_data-static)                                             | Gets the ModData from the provided namespace |
+| [`get_mod_data_all`](#get_mod_data_all-static)                                     | Gets the ModData of all loaded Mods as Dictionary. |
+| [`is_mod_loaded`](#is_mod_loaded-static)                                           | Returns true if the mod with the given mod_id was successfully loaded. |
+| [`append_node_in_scene`](#append_node_in_scene-static)                             | Appends a new node to a modified scene. |
+| [`save_scene`](#save_scene-static)                                                 | Saves a modified scene to a file. |
+| [`get_unpacked_dir`](#get_unpacked_dir-static)                                     | Returns the path to the directory where unpacked mods are stored. |
 
-```gdscript
-const LOG_NAME: String = "ModLoader:Mod"
-```
+### Mod Manager
+
+*Note: This section does not belong here, and needs to be moved.*
+
+## Methods Overview
+
+| Method | Description |
+| ------ | ----------- |
+| [`reload_mods`](#reload_mods)   | Reload all mods. |
+| [`disable_mods`](#disable_mods) | Disable all mods. |
+| [`disable_mod`](#disable_mod)   | Disable a mod. |
 
 ## Method Descriptions
 
@@ -227,3 +246,11 @@ Returns the path to the directory where unpacked mods are stored.
 
 Returns:
 - String: The path to the unpacked mods directory.
+
+## Constants Descriptions
+
+### LOG\_NAME
+
+```gdscript
+const LOG_NAME: String = "ModLoader:Mod"
+```
