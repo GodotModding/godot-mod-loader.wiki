@@ -8,6 +8,28 @@
 
 This Class provides methods for logging, retrieving logged data, and internal methods for working with log files.
 
+## Methods Overview
+
+| Method | Description |
+| ------ | ----------- |
+| [`fatal`](#fatal-static)                                         | Logs the error in red and a stack trace. Prefixed FATAL-ERROR. *Note: Stops the execution in editor* |
+| [`error`](#error-static)                                         | Logs the message and pushes an error. Prefixed ERROR. |
+| [`warning`](#warning-static)                                     | Logs the message and pushes a warning. Prefixed WARNING. |
+| [`info`](#info-static)                                           | Logs the message. Prefixed INFO. **Most mods will use this.** |
+| [`success`](#success-static)                                     | Logs the message. Prefixed SUCCESS. |
+| [`debug`](#debug-static)                                         | Logs the message. Prefixed DEBUG. |
+| [`debug_json_print`](#debug_json_print-static)                   | Logs the message formatted with [method JSON.print]. Prefixed DEBUG. |
+| [`get_all_as_resource`](#get_all_as_resource-static)             | Returns an array of log entries as a resource. |
+| [`get_all_as_string`](#get_all_as_string-static)                 | Returns an array of log entries as a resource. |
+| [`get_by_mod_as_resource`](#get_by_mod_as_resource-static)       | Returns an array of log entries as a resource for a specific mod_name. |
+| [`get_by_mod_as_string`](#get_by_mod_as_string-static)           | Returns an array of log entries as a string for a specific mod_name. |
+| [`get_by_type_as_resource`](#get_by_type_as_resource-static)     | Returns an array of log entries as a resource for a specific type. |
+| [`get_by_type_as_string`](#get_by_type_as_string-static)         | Returns an array of log entries as a string for a specific type. |
+| [`get_all`](#get_all-static)                                     | Returns an array of all log entries. |
+| [`get_by_mod`](#get_by_mod-static)                               | Returns an array of log entries for a specific mod_name. |
+| [`get_by_type`](#get_by_type-static)                             | Returns an array of log entries for a specific type. |
+| [`get_all_entries_as_string`](#get_all_entries_as_string-static) | Returns an array of log entries represented as strings. |
+
 ## Enumerations
 
 ### VERBOSITY\_LEVEL
