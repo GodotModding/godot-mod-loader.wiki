@@ -25,21 +25,6 @@ This Class provides functionality for working with per-mod Configurations.
 | [`get_current_config`](#get_current_config-static)     | Retrieves the currently active configuration for a specific mod |
 | [`get_current_config_name`](#get_current_config_name-static) | Retrieves the name of the current configuration for a specific mod Returns an empty string if no configuration exists for the mod or the user profile has not been loaded |
 
-
-## Constants Descriptions
-
-### DEFAULT\_CONFIG\_NAME
-
-```gdscript
-const DEFAULT_CONFIG_NAME: String = "default"
-```
-
-### LOG\_NAME
-
-```gdscript
-const LOG_NAME: String = "ModLoader:Config"
-```
-
 ## Method Descriptions
 
 ### create\_config <small>(static)</small>
@@ -213,3 +198,17 @@ mod_id (String): The ID of the mod to retrieve the current configuration name fo
 
 Returns:
 The currently active configuration name for the given mod id or an empty string if not found.
+
+## Constants Descriptions
+
+### DEFAULT\_CONFIG\_NAME
+
+```gdscript
+const DEFAULT_CONFIG_NAME: String = "default"
+```
+
+### LOG\_NAME
+
+```gdscript
+const LOG_NAME: String = "ModLoader:Config"
+```
