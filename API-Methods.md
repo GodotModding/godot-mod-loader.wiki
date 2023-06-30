@@ -142,7 +142,7 @@ The location of this example script extension would be here:
 
 `res://mods-unpacked/Author-ModName/extensions/singletons/progress_data.gd`
 
-```
+```gdscript
 # Our base script is the original game script.
 extends "res://singletons/progress_data.gd"
 
@@ -159,7 +159,7 @@ func load_game_file(path:String = SAVE_PATH)->void:
 
 To install it, call `modLoader.install_script_extension` from your mod's `mod_main.gd`, in `_init`:
 
-```
+```gdscript
 extends Node
 
 func _init(modLoader = ModLoader):
