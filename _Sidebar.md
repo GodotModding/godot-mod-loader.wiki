@@ -9,6 +9,7 @@
     * [ModLoaderDeprecated](modloaderdeprecated)
     * [ModLoaderLog](modloaderlog)
     * [ModLoaderMod](modloadermod)
+    * [ModLoaderModManager](ModLoaderModManager)
     * [ModLoaderUserProfile](modloaderuserprofile)
 * Reference
     * [Config JSON](config-json)
