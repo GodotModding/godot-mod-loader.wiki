@@ -30,30 +30,6 @@ This Class provides methods for logging, retrieving logged data, and internal me
 | [`get_by_type`](#get_by_type-static)                             | Returns an array of log entries for a specific type. |
 | [`get_all_entries_as_string`](#get_all_entries_as_string-static) | Returns an array of log entries represented as strings. |
 
-## Enumerations
-
-### VERBOSITY\_LEVEL
-
-```gdscript
-const VERBOSITY_LEVEL: Dictionary = {"DEBUG":3,"ERROR":0,"INFO":2,"WARNING":1}
-```
-
-## Constants Descriptions
-
-### LOG\_NAME
-
-```gdscript
-const LOG_NAME: String = "ModLoader:Log"
-```
-
-### MOD\_LOG\_PATH
-
-```gdscript
-const MOD_LOG_PATH: String = "user://logs/modloader.log"
-```
-
-Path to the latest log file.
-
 ## Method Descriptions
 
 ### fatal <small>(static)</small>
@@ -433,3 +409,27 @@ func time(a: ModLoaderLogEntry, b: ModLoaderLogEntry) -> bool
 ```
 
 Custom sorter that orders logs by time
+
+## Enumerations
+
+### VERBOSITY\_LEVEL
+
+```gdscript
+const VERBOSITY_LEVEL: Dictionary = {"DEBUG":3,"ERROR":0,"INFO":2,"WARNING":1}
+```
+
+## Constants Descriptions
+
+### LOG\_NAME
+
+```gdscript
+const LOG_NAME: String = "ModLoader:Log"
+```
+
+### MOD\_LOG\_PATH
+
+```gdscript
+const MOD_LOG_PATH: String = "user://logs/modloader.log"
+```
+
+Path to the latest log file.
