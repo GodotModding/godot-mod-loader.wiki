@@ -10,6 +10,8 @@ This Class provides methods for logging, retrieving logged data, and internal me
 
 ## Methods Overview
 
+### Logging 
+
 | Method | Description |
 | ------ | ----------- |
 | [`fatal`](#fatal-static)                                         | Logs the error in red and a stack trace. Prefixed FATAL-ERROR. *Note: Stops the execution in editor* |
@@ -19,6 +21,11 @@ This Class provides methods for logging, retrieving logged data, and internal me
 | [`success`](#success-static)                                     | Logs the message. Prefixed SUCCESS. |
 | [`debug`](#debug-static)                                         | Logs the message. Prefixed DEBUG. |
 | [`debug_json_print`](#debug_json_print-static)                   | Logs the message formatted with [method JSON.print]. Prefixed DEBUG. |
+
+### Accessing Stored Logs Data
+
+| Method | Description |
+| ------ | ----------- |
 | [`get_all_as_resource`](#get_all_as_resource-static)             | Returns an array of log entries as a resource. |
 | [`get_all_as_string`](#get_all_as_string-static)                 | Returns an array of log entries as a resource. |
 | [`get_by_mod_as_resource`](#get_by_mod_as_resource-static)       | Returns an array of log entries as a resource for a specific mod_name. |
