@@ -8,13 +8,14 @@
 
 API methods for deprecating funcs. Can be used by mods with public APIs.
 
-## Constants Descriptions
+## Methods Overview
 
-### LOG\_NAME
+| Method | Description |
+| ------ | ----------- |
+| [`deprecated_changed`](#deprecated_changed-static) | Marks a method that has changed its name or class. |
+| [`deprecated_removed`](#deprecated_removed-static) | Marks a method that has been entirely removed, with no replacement. Note: This should rarely be needed but is included for completeness. |
+| [`deprecated_message`](#deprecated_message-static) | Marks a method with a freeform deprecation message. |
 
-```gdscript
-const LOG_NAME: String = "ModLoader:Deprecated"
-```
 
 ## Method Descriptions
 
@@ -63,3 +64,11 @@ Parameters:
 - since_version (String): (optional) The version number from which the deprecation applies.
 
 Returns: void
+
+## Constants Descriptions
+
+### LOG\_NAME
+
+```gdscript
+const LOG_NAME: String = "ModLoader:Deprecated"
+```
