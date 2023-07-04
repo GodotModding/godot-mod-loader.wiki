@@ -17,7 +17,10 @@ var dir = ""
 var ext_dir = ""
 var trans_dir = ""
 
-func _init(modLoader = ModLoader):
+# With ModLoader Version 6.1.0 the `modLoader` parameter has been removed.
+# For more details visit: https://github.com/GodotModding/godot-mod-loader/releases/tag/v6.1.0
+# func _init(modLoader = ModLoader):
+func _init():
 	ModLoaderUtils.log_info("Init", MYMODNAME_LOG)
 	dir = modLoader.UNPACKED_DIR + MYMODNAME_MOD_DIR
 	ext_dir = dir + "extensions/"
