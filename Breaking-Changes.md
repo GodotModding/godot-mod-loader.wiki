@@ -1,7 +1,7 @@
 This page lists any breaking changes that occur with ModLoader releases.
 
 ## [v6.1.0](https://github.com/GodotModding/godot-mod-loader/releases/tag/v6.1.0)
-Please note that this update may break mods that still rely on the `modLoader` argument in their `_init()` function. To mitigate this, a fallback has been implemented that passes `self` as an argument if any arguments are detected in the `mod_main.gd` `_init()` function.
+Please note that this update may break mods that still rely on the `modLoader` argument in their `_init()` function. To mitigate this, a fallback and deprecation warning has been implemented that passes `self` as an argument if any arguments are detected in the `mod_main.gd` `_init()` function.
 
 ## [v6.0.2](https://github.com/GodotModding/godot-mod-loader/releases/tag/v6.0.2)
 
