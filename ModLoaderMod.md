@@ -13,7 +13,6 @@ This Class provides helper functions to build mods.
 | Method | Description |
 | ------ | ----------- |
 | [`install_script_extension`](#install_script_extension-static)                     | ⭐ Install a script extension that extends a vanilla script. |
-| [`uninstall_script_extension`](#uninstall_script_extension-static)                 | Uninstall a script extension. |
 | [`register_global_classes_from_array`](#register_global_classes_from_array-static) | Register an array of classes to the global scope, since Godot only does that in the editor. |
 | [`add_translation`](#add_translation-static)                                       | ⭐ Add a translation file. |
 | [`get_mod_data`](#get_mod_data-static)                                             | Gets the ModData from the provided namespace |
@@ -45,19 +44,6 @@ but it's good practice to do so.*
 
 Parameters:
 - child_script_path (String): The path to the mod's extender script.
-
-Returns: void
-
-### uninstall\_script\_extension <small>(static)</small>
-
-```gdscript
-func uninstall_script_extension(extension_script_path: String) -> void
-```
-
-Uninstall a script extension.
-
-Parameters:
-- extension_script_path (String): The path to the extension script to be uninstalled.
 
 Returns: void
 
