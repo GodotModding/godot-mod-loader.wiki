@@ -12,7 +12,7 @@ To install ModLoader into your project:
 	-	Repeat the above steps for *mod_loader_store.gd*
 1. Reorder the autoloads so that `ModLoaderStore` is at the top and `ModLoader` is in the second spot.
     - *Note: The ModLoader autoloads must be placed at the top of the autoload list to ensure they can affect other autoloads/singletons.*
-	- *Note: In certain cases, you may want to make modding of an autoload more difficult, such as for cheat detection. In such cases, you can use the `allow_modloader_autoloads_anywhere` setting. Read more about it on the Mod Loader Options page.*
+	- *Note: In certain cases, you may want to make modding of an autoload more difficult, such as for cheat detection. In such cases, you can use the `allow_modloader_autoloads_anywhere` setting. Read more about it on the [Mod Loader Options page](Mod-Loader-Options).*
 1. Click Close, and save your project.
     - Scene > Save All Scenes
 
