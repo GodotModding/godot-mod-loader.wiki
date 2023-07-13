@@ -8,21 +8,19 @@
 
 This Class provides methods for working with user profiles.
 
-## Constants Descriptions
+## Methods Overview
 
-### FILE\_PATH\_USER\_PROFILES
-
-```gdscript
-const FILE_PATH_USER_PROFILES: String = "user://mod_user_profiles.json"
-```
-
-The path where the Mod User Profiles data is stored.
-
-### LOG\_NAME
-
-```gdscript
-const LOG_NAME: String = "ModLoader:UserProfile"
-```
+| Method                                      | Description                                                                                       |
+|---------------------------------------------|---------------------------------------------------------------------------------------------------|
+| [`enable_mod()`](#enable_mod)         | Enables a mod - it will be loaded on the next game start                                           |
+| [`disable_mod()`](#disable_mod)       | Disables a mod - it will not be loaded on the next game start                                      |
+| [`set_mod_current_config()`](#set_mod_current_config) | Sets the current config for a mod in a user profile's mod_list                           |
+| [`create_profile()`](#create_profile) | Creates a new user profile with the given name, using the currently loaded mods as the mod list |
+| [`set_profile()`](#set_profile)       | Sets the current user profile to the given user profile                                           |
+| [`delete_profile()`](#delete_profile) | Deletes the given user profile                                                                     |
+| [`get_current()`](#get_current)       | Returns the current user profile                                                                   |
+| [`get_profile()`](#get_profile)       | Returns the user profile with the given name                                                      |
+| [`get_all_as_array()`](#get_all_as_array) | Returns an array containing all user profiles stored in ModLoaderStore                          |
 
 ## Method Descriptions
 
