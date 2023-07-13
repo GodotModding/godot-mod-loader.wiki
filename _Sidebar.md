@@ -12,6 +12,7 @@
     * [ModLoaderModManager](ModLoaderModManager)
     * [ModLoaderUserProfile](modloaderuserprofile)
 * Reference
+    * [Mod Loader Options](Mod-Loader-Options)
     * [Config JSON](config-json)
     * [CLI Args](cli-args)
 * Guides
