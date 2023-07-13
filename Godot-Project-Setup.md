@@ -4,19 +4,21 @@ If you don't have your project set up yet, see [Decompiling Games](decompiling-g
 
 To install ModLoader into your project:
 
-1. Create a folder called `addons` to your project, and add the *mod_loader* folder to it
-1. Add **mod_loader.gd** to your project's Autoload settings:
+1. Create a folder called `addons`, and add the *mod_loader* and *JSON_Schema_Validator* folder to it.
+1. Add **mod_loader.gd** and **mod_loader_store.gd** to your project's Autoload settings:
     - Project > Project Settings > Autoload
-    - At the top left, click the folder icon next to Path. Browse to **mod_loader.gd** and select it.
+    - At the top left, click the folder icon next to Path. Browse to *res://addons/mod_loader/mod_loader.gd* and select it.
     - At the top right, `ModLoader` will be shown in the "Node Name" field. Click Add.
-1. Move ModLoader to the **top** of your autoloads list.
-    - *Note: ModLoader has to be the first autoload, otherwise it can't affect other autoloads/singletons*
+	-	Repeat the above steps for *mod_loader_store.gd*
+1. Reorder the autoloads so that `ModLoaderStore` is at the top and `ModLoader` is in the second spot.
+    - *Note: The ModLoader autoloads must be placed at the top of the autoload list to ensure they can affect other autoloads/singletons.*
+	- *Note: In certain cases, you may want to make modding of an autoload more difficult, such as for cheat detection. In such cases, you can use the `allow_modloader_autoloads_anywhere` setting. Read more about it on the Mod Loader Options page.*
 1. Click Close, and save your project.
     - Scene > Save All Scenes
 
-![Autoload Settings](https://user-images.githubusercontent.com/43499897/213765493-a860cacf-1b16-43bc-95b8-0f6aae4924ba.png)
+![Autoload Settings](https://github.com/GodotModding/godot-mod-loader/assets/41547570/8903c4b0-f8cb-40f9-a690-6947b7c4a3a2)
 
-*Shown above: Adding ModLoader to the autoload settings for the game Brotato*
+*Shown above: Adding `ModLoaderStore` and `ModLoader` to the autoload settings for the game Brotato*
 
 ## Related Pages
 
