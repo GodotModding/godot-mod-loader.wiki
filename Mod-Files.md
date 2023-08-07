@@ -5,7 +5,7 @@ Mods you create must have the following 2 files:
 
 ## mod_main.gd
 
-See [API Methods](API-Methods) for more info.
+See [ModLoader-API](ModLoader-API) for more info.
 
 ```gdscript
 extends Node
