@@ -62,7 +62,7 @@ Format: `{ "base": "ParentClass", "class": "ClassName", "language": "GDScript", 
 *Note: You can find these easily in the project.godot file under `_global_script_classes`
 (but you should only include classes belonging to your mod)*
 
-*Note: Using this method create `override.cfg` in game directory, so any mod using it would require for player to restart game once, or it may cause crash as the elements refer by class will be inaccessible. Additionally, if you have mod uploader placed in the same location (Godot based), it will crash it.*
+*Note: Using this method creates the `override.cfg` file in the game directory. If a mod uses it, the player is required to restart the game once, otherwise it may cause a crash as elements referred to by the class will be inaccessible. Additionally, any other Godot application (like the workshop uploader) will crash due to mismatched project settings.*
 
 Parameters:
 - new_global_classes (Array): An array of class definitions to be registered.
