@@ -1,6 +1,6 @@
 ## overwrites.gd
 
-The *overwrites.gd* file is used to define resource overwrites in a separate file. In general, any file in a project can be overwritten, but we highly recommend that you only use this feature for images and audio.
+The *overwrites.gd* file is used to define resource overwrites in a separate file. In general, any file in a project can be overwritten, but we highly recommend that you only use this feature for images and audio or any other type that inherits from Resource.
 
 We recommend the following directory structure for your overwrites:
 ```
@@ -35,15 +35,15 @@ func _init():
 	overwrite_0.take_over_path("res://assets/images/GodotModded.png")
 ```
 or, using `load`  
-*Note: The declaration for the new overwrite needs to be in global scope, otherwise Godot won't be able to find the file. No idea why though.*
+*Note: The declaration for the new overwrite needs to have global scope (not inside a function), otherwise Godot won't be able to find the file. No idea why though.*
 ```gdscript
 extends Node
 
-var icon_overwrite: Texture # this NEEDS to be global
+var icon_overwrite: Texture # this declaration NEEDS to have global scope
 const ICONS := [
 	"GodotModded.png",
 	"UpgradeIcon.png"
-] # you could also use the Directory class instead - not done for simplicity
+]
 
 func _init():
 	for image in ICONS:
@@ -51,6 +51,7 @@ func _init():
 		icon_overwrite.take_over_path("res://assets/icons".plus_file(image))
 
 ```
+Instead of using an array of Strings here, you could also use the [Directory](https://docs.godotengine.org/en/3.5/classes/class_directory.html) class to go over each file in a folder and create and overwrite with it.
 
 ### Mod Tool
 
