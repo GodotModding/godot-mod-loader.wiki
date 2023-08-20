@@ -34,6 +34,23 @@ func _init():
 	var overwrite_0 = preload("res://mods-unpacked/Author-ModName/overwrites/assets/images/GodotModded.png")
 	overwrite_0.take_over_path("res://assets/images/GodotModded.png")
 ```
+or, using `load`  
+*Note: The declaration for the new overwrite needs to be in global scope, otherwise Godot won't be able to find the file. No idea why though.*
+```gdscript
+extends Node
+
+var icon_overwrite: Texture # this NEEDS to be global
+const ICONS := [
+	"GodotModded.png",
+	"UpgradeIcon.png"
+] # you could also use the Directory class instead - not done for simplicity
+
+func _init():
+	for image in ICONS:
+		icon_overwrite = load("res://mods-unpacked/Author-ModName/overwrites/assets/icons".plus_file(image))
+		icon_overwrite.take_over_path("res://assets/icons".plus_file(image))
+
+```
 
 ### Mod Tool
 
