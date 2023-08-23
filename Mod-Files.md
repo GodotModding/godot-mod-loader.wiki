@@ -39,7 +39,7 @@ func _ready() -> void:
 	ModLoaderLog.info("Ready!", AUTHORNAME_MODNAME_LOG_NAME)
 ```
 
-> ⚠ **Warning**: The const variable you use to log (`MYMODNAME_LOG` in the example above) should **always** be unique to your own mod, in every file you use it. Otherwise, if another mod uses that same variable, you'll get an error.
+> ⚠ **Warning**: The const variable you use to log (`AUTHORNAME_MODNAME_LOG_NAME` in the example above) should **always** be unique to your own mod, in every file you use it. Otherwise, if another mod uses that same variable, you'll get an error.
 
 ## manifest.json
 
