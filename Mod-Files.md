@@ -10,31 +10,33 @@ See [ModLoader-API](ModLoader-API) for more info.
 ```gdscript
 extends Node
 
-const MYMODNAME_MOD_DIR = "AuthorName-ModName/"
-const MYMODNAME_LOG = "AuthorName-ModName"
 
-var dir = ""
-var ext_dir = ""
-var trans_dir = ""
+const AUTHORNAME_MODNAME_DIR := "AuthorName-ModName"
+const AUTHORNAME_MODNAME_LOG_NAME := "AuthorName-ModName:Main"
 
-# With ModLoader Version 6.1.0 the `modLoader` parameter has been removed.
-# For more details visit: https://github.com/GodotModding/godot-mod-loader/releases/tag/v6.1.0
-# func _init(modLoader = ModLoader):
-func _init():
-	ModLoaderUtils.log_info("Init", MYMODNAME_LOG)
-	dir = modLoader.UNPACKED_DIR + MYMODNAME_MOD_DIR
-	ext_dir = dir + "extensions/"
-	trans_dir = dir + "translations/"
+var mod_dir_path := ""
+var extensions_dir_path := ""
+var translations_dir_path := ""
 
+
+func _init() -> void:
+	mod_dir_path = ModLoaderMod.get_unpacked_dir().plus_file(AUTHORNAME_MODNAME_DIR)
 	# Add extensions
-	modLoader.install_script_extension(ext_dir + "main.gd")
-
+	install_script_extensions()
 	# Add translations
-	modLoader.add_translation_from_resource(trans_dir + "modname_text.en.translation")
+	add_translations()
 
 
-func _ready():
-	ModLoaderUtils.log_info("Done", MYMODNAME_LOG)
+func install_script_extensions() -> void:
+	extensions_dir_path = mod_dir_path.plus_file("extensions")
+
+
+func add_translations() -> void:
+	translations_dir_path = mod_dir_path.plus_file("translations")
+
+
+func _ready() -> void:
+	ModLoaderLog.info("Ready!", AUTHORNAME_MODNAME_LOG_NAME)
 ```
 
 > ⚠ **Warning**: The const variable you use to log (`MYMODNAME_LOG` in the example above) should **always** be unique to your own mod, in every file you use it. Otherwise, if another mod uses that same variable, you'll get an error.
