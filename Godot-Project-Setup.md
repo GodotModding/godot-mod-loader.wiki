@@ -20,6 +20,11 @@ To install ModLoader into your project:
 
 *Shown above: Adding `ModLoaderStore` and `ModLoader` to the autoload settings for the game Brotato*
 
+## Related Examples
+
+- [GodotModding-UserProfileUI](https://github.com/GodotModding/GodotModding-UserProfileUI) - A mod that adds an interface to manage mod user profiles, to handle enabling and disabling of mods.
+- [GodotModding-ModConfigEditor](https://github.com/GodotModding/GodotModding-ModConfigEditor) - A mod that adds an interface to edit mod configs, the user settings that mod developers can add for users to customise their experience.
+
 ## Related Pages
 
 - [Decompiling Games](https://github.com/GodotModding/godot-mod-loader/wiki/Decompiling-Games) - Instructions for decompiling a game, for editing in Godot.
