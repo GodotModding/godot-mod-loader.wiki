@@ -55,13 +55,17 @@ func _ready() -> void:
 	],
 	"extra": {
 		"godot": {
+			"authors": ["AuthorName"],
+			"tags": ["tag1", "tag2"],
+			"description_rich": "",
+			"optional_dependencies": ["IDs your mod should load after if they are loaded"],
+			"load_before": ["IDs your mod should load before"],
 			"incompatibilities": [
 				"Add IDs of other mods here, if your mod conflicts with them"
 			],
-			"authors": ["AuthorName"],
-			"compatible_mod_loader_version": ["3.0.0"],
-			"compatible_game_version": ["0.6.1.6"],
-			"config_defaults": {}
+			"compatible_mod_loader_version": ["6.2.0"],
+			"compatible_game_version": ["1.2.3"],
+			"config_schema": {}
 		}
 	}
 }
