@@ -22,6 +22,7 @@
     * [Global Classes & Child Nodes](Global-Classes-&-Child-Nodes)
     * [Overwriting Game Resources](Overwriting-Game-Resources)
     * [Logging Best Practices](Logging)
+    * [Creating a Mod Config Schema](Mod-Configs)
 * Versions & Releases
     * [Upcoming Features](Upcoming-Features)
     * [Breaking Changes](Breaking-Changes)
