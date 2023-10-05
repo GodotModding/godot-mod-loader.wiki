@@ -3,7 +3,7 @@
     * [Add ModLoader to your Godot Project](Godot-Project-Setup)
     * [Mod Structure](Mod-Structure)
     * [Mod Files](Mod-Files)
-    * [ModLoader Setup](Mod-Loader-Setup)
+    * [ModLoader Self Setup](Mod-Loader-Self-Setup)
 * [ModLoader API](ModLoader-API)
     * [ModLoaderConfig](modloaderconfig)
     * [ModLoaderDeprecated](modloaderdeprecated)
@@ -12,6 +12,7 @@
     * [ModLoaderModManager](ModLoaderModManager)
     * [ModLoaderUserProfile](modloaderuserprofile)
 * Reference
+    * [Script Extensions](Script-Extensions)
     * [Mod Loader Options](Mod-Loader-Options)
     * [Config JSON](config-json)
     * [CLI Args](cli-args)

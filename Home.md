@@ -14,7 +14,7 @@ This wiki covers aspects of ModLoader in depth.
 
 ### Mod user?
 1. Check if the ModLoader is already integrated into the game you want to mod. Only continue if that is not the case 
-1. [Set up the ModLoader](Mod-Loader-Setup)
+1. [Set up the ModLoader](Mod-Loader-Self-Setup)
 
 ### Game Developer?
 1. [Add ModLoader to your Godot Project](Godot-Project-Setup).

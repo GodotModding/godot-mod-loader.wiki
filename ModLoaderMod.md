@@ -42,6 +42,8 @@ Example: `extends "res://singletons/utils.gd"`.
 *Note: Your extender script doesn't have to follow the same directory path as the vanilla file,
 but it's good practice to do so.*
 
+*To learn more about script extensions, read: [Script-Extensions](https://github.com/GodotModding/godot-mod-loader/wiki/Script-Extensions)*
+
 Parameters:
 - child_script_path (String): The path to the mod's extender script.
 
@@ -59,6 +61,8 @@ Format: `{ "base": "ParentClass", "class": "ClassName", "language": "GDScript", 
 
 *Note: You can find these easily in the project.godot file under `_global_script_classes`
 (but you should only include classes belonging to your mod)*
+
+*Note: Using this method creates the `override.cfg` file in the game directory. If a mod uses it, the player is required to restart the game once, otherwise it may cause a crash as elements referred to by the class will be inaccessible. Additionally, any other Godot application (like the workshop uploader) will crash due to mismatched project settings.*
 
 Parameters:
 - new_global_classes (Array): An array of class definitions to be registered.

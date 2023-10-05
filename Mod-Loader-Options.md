@@ -20,10 +20,6 @@ For easy configuration of the Mod Loader, you can use the options resource. Navi
 | ignore_deprecated_errors           | If set to true, using deprecated functions will trigger a warning instead of a fatal error.                                                                                                                                       |
 | ignored_mod_names_in_log           | List of mods whose messages should be ignored in the log.                                                                                                                                                                           |
 
-## Feature Override Options (Feature Flags)
-*Introduced in v6.2.0*  
-🛠*TODO*🛠
-
 ## Profiles
 
 You can find predefined option profiles in *res://addons/mod_loader/options/profiles*. These resource files can be dragged and dropped into the value field of a specific feature flag entry.
@@ -39,3 +35,20 @@ You can create your own option profiles by saving a `ModLoaderOptionsProfile` re
 - Now you can edit it to your liking by double-clicking it in the file dialog   
 ![Screenshot of the resource editor](https://github.com/GodotModding/godot-mod-loader/assets/41547570/ade84f16-0810-4d58-9525-64f5d24ed73c)
 - Use it as shown above.
+
+## Feature Override Options (Feature Tags)
+*Introduced in v6.2.0*  
+
+If you have a specific feature tag that should use different settings, you can set them as a key-value pair here.
+The most common use case is to use different settings when in the editor - using the `editor` tag - that's why it is already set as an override by default. 
+
+Another use case is managing multiple release platforms - Steam and others. In that case, you would define a custom feature tag for steam, add it as override and enable steam workshop in the corresponding options. Of course you can also use steam workshop as default and disable it otherwise though.
+
+To add another override, add a new entry to the dictionary. 
+- Select *String* as type for the key and enter one of [Godot's feature tags](https://docs.godotengine.org/en/3.5/tutorials/export/feature_tags.html) or one you have defined yourself. 
+- Select *Resource* as type for the value and drag one of the available `ModLoaderOptionsProfile` resources into the field.
+
+> ❕ Note: Be careful with "overlapping" feature tags. Since dictionaries are not ordered, we cannot guarantee the order of two overrides being applied. If, for example both `Windows` and `release` define an override, the result is not predictable.
+
+
+

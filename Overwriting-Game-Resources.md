@@ -1,6 +1,6 @@
 ## overwrites.gd
 
-The *overwrites.gd* file is used to define resource overwrites in a separate file. In general, any file in a project can be overwritten, but we highly recommend that you only use this feature for images and audio.
+The *overwrites.gd* file is used to define resource overwrites in a separate file. In general, any file in a project can be overwritten, but we highly recommend that you only use this feature for images and audio or any other type that inherits from Resource.
 
 We recommend the following directory structure for your overwrites:
 ```
@@ -27,6 +27,7 @@ Ideally, structure your overwrites as shown above.
 
 
 ### Example
+Using `preload`  
 ```gdscript
 extends Node
 
@@ -34,6 +35,25 @@ func _init():
 	var overwrite_0 = preload("res://mods-unpacked/Author-ModName/overwrites/assets/images/GodotModded.png")
 	overwrite_0.take_over_path("res://assets/images/GodotModded.png")
 ```
+Using `load`  
+Load only works if the overwrite goes into global scope at some point, otherwise Godot won't be able to find the file. No idea why. There are two ways to do this: a global variable declaration or a global Array to which the overwrites are appended. The global variable only works for a single overwrite, so this example uses the Array.
+
+```gdscript
+extends Node
+
+var icons: Array # this declaration NEEDS to have global scope
+const ICONS := [
+	"GodotModded.png",
+	"UpgradeIcon.png"
+]
+
+func _init():
+	for image in ICONS:
+		var icon_overwrite := load("res://mods-unpacked/Author-ModName/overwrites/assets/icons".plus_file(image))
+		icon_overwrite.take_over_path("res://assets/icons".plus_file(image))
+		icons.append(icon_overwrite)  # this essentially pulls the overwrite into global scope
+```
+Instead of using an array of Strings here, you could also use the [Directory](https://docs.godotengine.org/en/3.5/classes/class_directory.html) class to go over each file in a folder and create and overwrite with it.
 
 ### Mod Tool
 
