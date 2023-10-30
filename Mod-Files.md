@@ -18,7 +18,8 @@ var mod_dir_path := ""
 var extensions_dir_path := ""
 var translations_dir_path := ""
 
-
+# Before v6.1.0
+# func _init(modLoader = ModLoader) -> void:
 func _init() -> void:
 	mod_dir_path = ModLoaderMod.get_unpacked_dir().plus_file(AUTHORNAME_MODNAME_DIR)
 	# Add extensions
