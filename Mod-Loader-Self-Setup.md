@@ -3,7 +3,7 @@
 If the game you want to mod does not natively use this ModLoader, you will have to complete a few steps to set it up:  
 `Note:` Folder locations listed below
 
-1. Download the latest release of the ModLoader
+1. Download the [latest release](https://github.com/GodotModding/godot-mod-loader/releases) of the ModLoader
 1. Place the `/addons` folder from the ModLoader next to the executable of the game you want to mod.
 1. set this flag `--script addons/mod_loader/mod_loader_setup.gd`
    - Steam: right-click the game in the game list > press `properties` > enter in `startup options` 
