@@ -22,8 +22,10 @@ This wiki covers aspects of ModLoader in depth.
 
 ## Reference
 
+- [Script Extensions](Script-Extensions)
+- [Mod Loader Options](Mod-Loader-Options)
 - [Config JSON](config-json)
-- [Advanced](advanced)
+- [CLI Args](cli-args)
 
 ## Guides
 
