@@ -29,9 +29,10 @@ This wiki covers aspects of ModLoader in depth.
 
 - [Decompiling Games](Decompiling-Games)
 - [GodotSteam](GodotSteam)
-- [Advanced Modding Techniques](Advanced)
+- [Global Classes & Child Nodes](Global-Classes-&-Child-Nodes)
 - [Overwriting Game Resources](Overwriting-Game-Resources)
 - [Logging Best Practices](Logging)
+- [Creating a Mod Config Schema](Mod-Configs)
 
 ## Versions & Releases
 
