@@ -30,10 +30,12 @@ func _init() -> void:
 
 func install_script_extensions() -> void:
 	extensions_dir_path = mod_dir_path.plus_file("extensions")
+        # ModLoaderMod.install_script_extension(extensions_dir_path.plus_file(...))
 
 
 func add_translations() -> void:
 	translations_dir_path = mod_dir_path.plus_file("translations")
+        # ModLoaderMod. add_translation(translations_dir_path.plus_file(...))
 
 
 func _ready() -> void:
