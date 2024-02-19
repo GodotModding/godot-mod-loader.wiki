@@ -40,18 +40,19 @@ func load_game_file(path:String = SAVE_PATH)->void:
 
 	# Calling the base method will call the original game method:
 	.load_game_file(modded_path)
+        # Godot 4 uses the super() method instead of prefixing the original method with a .
 
 	# Note that if the vanilla script returned something, we would do this instead:
 	#return .load_game_file(modded_path)
 ```
 
-To install it, call `modLoader.install_script_extension` from your mod's `mod_main.gd`, in `_init`:
+To install it, call `ModLoaderMod.install_script_extension` from your mod's `mod_main.gd`, in `_init`:
 
 ```gdscript
 extends Node
 
-func _init(modLoader = ModLoader):
-	modLoader.install_script_extension('res://mods-unpacked/Author-ModName/extensions/singletons/progress_data.gd')
+func _init():
+	ModLoaderMod.install_script_extension('res://mods-unpacked/Author-ModName/extensions/singletons/progress_data.gd')
 ```
 
 ## Inheritance chaining
