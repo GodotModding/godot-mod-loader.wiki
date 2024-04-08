@@ -30,7 +30,7 @@ func _init() -> void:
 
 func install_script_extensions() -> void:
 	extensions_dir_path = mod_dir_path.plus_file("extensions")
-        # ModLoaderMod.install_script_extension(extensions_dir_path.plus_file(...))
+        # ModLoaderMod.install_script_extension(extensions_dir_path.plus_file(...)) # plus_file is path_join in Godot 4
 
 
 func add_translations() -> void:
