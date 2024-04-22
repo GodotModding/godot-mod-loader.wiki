@@ -10,7 +10,6 @@ This wiki covers aspects of ModLoader in depth.
 1. Create your [Mod Structure](Mod-Structure)
 1. Create your [Mod Files](Mod-Files)
 1. Use the [API Methods](API-Methods)
-1. Use the [Logs](Logging)
 
 ### Mod user?
 1. Check if the ModLoader is already integrated into the game you want to mod. Only continue if that is not the case 
