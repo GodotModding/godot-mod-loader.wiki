@@ -1,3 +1,6 @@
+> [!NOTE]  
+> Documentation has been moved! Please go to https://wiki.godotmodding.com/!
+
 This wiki covers aspects of ModLoader in depth.
 
 ## Getting Started
